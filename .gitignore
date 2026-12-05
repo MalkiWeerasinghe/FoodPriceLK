@@ -6,3 +6,4 @@ venv/
 .env
 catboost_info/
 *.tmp
+assests/

@@ -1,16 +1,18 @@
 [
   {
     "item": "Coconut (Large)",
-    "display_name": "Coconut (Large)",
+    "display_name": "Coconut (large)",
     "category": "Coconut",
+    "icon": "\ud83e\udd65",
     "unit": "each",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Coconut (Medium)",
-    "display_name": "Coconut (Medium)",
+    "display_name": "Coconut (medium)",
     "category": "Coconut",
+    "icon": "\ud83e\udd65",
     "unit": "each",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -19,6 +21,7 @@
     "item": "Coconut (small)",
     "display_name": "Coconut (small)",
     "category": "Coconut",
+    "icon": "\ud83e\udd65",
     "unit": "each",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -27,6 +30,7 @@
     "item": "Coconut - Average",
     "display_name": "Coconut",
     "category": "Coconut",
+    "icon": "\ud83e\udd65",
     "unit": "each",
     "default_qty": 7.0,
     "in_default_basket": true
@@ -35,22 +39,25 @@
     "item": "Coconut Oil",
     "display_name": "Coconut oil (750ml)",
     "category": "Coconut",
+    "icon": "\ud83e\uded9",
     "unit": "750ml",
     "default_qty": 0.5,
     "in_default_basket": true
   },
   {
     "item": "Dried Fish - Katta",
-    "display_name": "Dried Fish - Katta",
+    "display_name": "Dried fish - Katta",
     "category": "Fish",
+    "icon": "\ud83d\udc20",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Dried Fish - Salaya - Average",
-    "display_name": "Dried Fish - Salaya - Average",
+    "display_name": "Dried fish - Salaya",
     "category": "Fish",
+    "icon": "\ud83d\udc20",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -59,78 +66,88 @@
     "item": "Dried Fish - Spratts",
     "display_name": "Dried sprats",
     "category": "Fish",
+    "icon": "\ud83d\udc20",
     "unit": "1kg",
     "default_qty": 0.25,
     "in_default_basket": true
   },
   {
     "item": "Fresh Fish - Balaya",
-    "display_name": "Fresh Fish - Balaya",
+    "display_name": "Fish - Balaya",
     "category": "Fish",
+    "icon": "\ud83d\udc1f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Fresh Fish - Hurulla",
-    "display_name": "Fresh Fish - Hurulla",
+    "display_name": "Fish - Hurulla",
     "category": "Fish",
+    "icon": "\ud83d\udc1f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Fresh Fish - Kelewella",
-    "display_name": "Fresh Fish - Kelewella",
+    "display_name": "Fish - Kelewella",
     "category": "Fish",
+    "icon": "\ud83d\udc1f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Fresh Fish - Linna",
-    "display_name": "Fresh Fish - Linna",
+    "display_name": "Fish - Linna",
     "category": "Fish",
+    "icon": "\ud83d\udc1f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Fresh Fish - Mora",
-    "display_name": "Fresh Fish - Mora",
+    "display_name": "Fish - Mora",
     "category": "Fish",
+    "icon": "\ud83d\udc1f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Fresh Fish - Mullet",
-    "display_name": "Fresh Fish - Mullet",
+    "display_name": "Fish - Mullet",
     "category": "Fish",
+    "icon": "\ud83d\udc1f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Fresh Fish - Parati",
-    "display_name": "Fresh Fish - Parati",
+    "display_name": "Fish - Parati",
     "category": "Fish",
+    "icon": "\ud83d\udc1f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Fresh Fish - Paraw",
-    "display_name": "Fresh Fish - Paraw",
+    "display_name": "Fish - Paraw",
     "category": "Fish",
+    "icon": "\ud83d\udc1f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Fresh Fish - Prawns",
-    "display_name": "Fresh Fish - Prawns",
+    "display_name": "Fish - Prawns",
     "category": "Fish",
+    "icon": "\ud83e\udd90",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -139,30 +156,34 @@
     "item": "Fresh Fish - Salaya",
     "display_name": "Fish - Salaya",
     "category": "Fish",
+    "icon": "\ud83d\udc1f",
     "unit": "1kg",
     "default_qty": 1.0,
     "in_default_basket": true
   },
   {
     "item": "Fresh Fish - Small Mullet",
-    "display_name": "Fresh Fish - Small Mullet",
+    "display_name": "Fish - Small Mullet",
     "category": "Fish",
+    "icon": "\ud83d\udc1f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Fresh Fish - Thalapath",
-    "display_name": "Fresh Fish - Thalapath",
+    "display_name": "Fish - Thalapath",
     "category": "Fish",
+    "icon": "\ud83d\udc1f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Maldive Fish",
-    "display_name": "Maldive Fish",
+    "display_name": "Maldive fish",
     "category": "Fish",
+    "icon": "\ud83d\udc1f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -171,30 +192,34 @@
     "item": "Tin Fish",
     "display_name": "Tin fish (425g)",
     "category": "Fish",
+    "icon": "\ud83e\udd6b",
     "unit": "425g",
     "default_qty": 1.0,
     "in_default_basket": true
   },
   {
     "item": "Anamalu",
-    "display_name": "Anamalu",
+    "display_name": "Anamalu (banana)",
     "category": "Fruits",
+    "icon": "\ud83c\udf4c",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Kolikuttu",
-    "display_name": "Kolikuttu",
+    "display_name": "Kolikuttu (banana)",
     "category": "Fruits",
+    "icon": "\ud83c\udf4c",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Papaw",
-    "display_name": "Papaw",
+    "display_name": "Papaya",
     "category": "Fruits",
+    "icon": "\ud83c\udf48",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -203,14 +228,16 @@
     "item": "Pineapple",
     "display_name": "Pineapple",
     "category": "Fruits",
+    "icon": "\ud83c\udf4d",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Sour Plantain",
-    "display_name": "Sour Plantain",
+    "display_name": "Sour plantain (banana)",
     "category": "Fruits",
+    "icon": "\ud83c\udf4c",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -219,6 +246,7 @@
     "item": "Gotukola",
     "display_name": "Gotukola",
     "category": "Leafy Greens",
+    "icon": "\ud83e\udd6c",
     "unit": "bunch",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -227,6 +255,7 @@
     "item": "Kankun",
     "display_name": "Kankun",
     "category": "Leafy Greens",
+    "icon": "\ud83e\udd6c",
     "unit": "bunch",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -235,14 +264,16 @@
     "item": "Kathurumurunga",
     "display_name": "Kathurumurunga",
     "category": "Leafy Greens",
+    "icon": "\ud83e\udd6c",
     "unit": "bunch",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Kohila Leaves",
-    "display_name": "Kohila Leaves",
+    "display_name": "Kohila leaves",
     "category": "Leafy Greens",
+    "icon": "\ud83e\udd6c",
     "unit": "bunch",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -251,14 +282,16 @@
     "item": "Mukunuwenna",
     "display_name": "Mukunuwenna",
     "category": "Leafy Greens",
+    "icon": "\ud83e\udd6c",
     "unit": "bunch",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Nivithi",
-    "display_name": "Nivithi",
+    "display_name": "Nivithi (spinach, 500g)",
     "category": "Leafy Greens",
+    "icon": "\ud83e\udd6c",
     "unit": "500g",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -267,6 +300,7 @@
     "item": "Sarana",
     "display_name": "Sarana",
     "category": "Leafy Greens",
+    "icon": "\ud83e\udd6c",
     "unit": "bunch",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -275,6 +309,7 @@
     "item": "Thampala",
     "display_name": "Thampala",
     "category": "Leafy Greens",
+    "icon": "\ud83e\udd6c",
     "unit": "bunch",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -283,14 +318,16 @@
     "item": "Beef",
     "display_name": "Beef",
     "category": "Meat & Eggs",
+    "icon": "\ud83e\udd69",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Chicken - Broiler",
-    "display_name": "Chicken - Broiler",
+    "display_name": "Chicken (broiler, frozen)",
     "category": "Meat & Eggs",
+    "icon": "\ud83c\udf57",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -299,6 +336,7 @@
     "item": "Chicken - Fresh",
     "display_name": "Chicken",
     "category": "Meat & Eggs",
+    "icon": "\ud83c\udf57",
     "unit": "1kg",
     "default_qty": 1.0,
     "in_default_basket": true
@@ -307,22 +345,25 @@
     "item": "Egg - (Average)",
     "display_name": "Eggs",
     "category": "Meat & Eggs",
+    "icon": "\ud83e\udd5a",
     "unit": "each",
     "default_qty": 10.0,
     "in_default_basket": true
   },
   {
     "item": "Egg - Red",
-    "display_name": "Egg - Red",
+    "display_name": "Eggs (brown)",
     "category": "Meat & Eggs",
+    "icon": "\ud83e\udd5a",
     "unit": "each",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Egg - White",
-    "display_name": "Egg - White",
+    "display_name": "Eggs (white)",
     "category": "Meat & Eggs",
+    "icon": "\ud83e\udd5a",
     "unit": "each",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -331,6 +372,7 @@
     "item": "Mutton",
     "display_name": "Mutton",
     "category": "Meat & Eggs",
+    "icon": "\ud83c\udf56",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -339,6 +381,7 @@
     "item": "Pork",
     "display_name": "Pork",
     "category": "Meat & Eggs",
+    "icon": "\ud83e\udd53",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -347,6 +390,7 @@
     "item": "B.Onions - Imported",
     "display_name": "Big onions",
     "category": "Onions & Potatoes",
+    "icon": "\ud83e\uddc5",
     "unit": "1kg",
     "default_qty": 0.5,
     "in_default_basket": true
@@ -355,14 +399,16 @@
     "item": "Potatoes - Imported",
     "display_name": "Potatoes",
     "category": "Onions & Potatoes",
+    "icon": "\ud83e\udd54",
     "unit": "1kg",
     "default_qty": 1.0,
     "in_default_basket": true
   },
   {
     "item": "Potatoes - Local",
-    "display_name": "Potatoes - Local",
+    "display_name": "Potatoes (local)",
     "category": "Onions & Potatoes",
+    "icon": "\ud83e\udd54",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -371,14 +417,16 @@
     "item": "Red Onions - Average",
     "display_name": "Red onions",
     "category": "Onions & Potatoes",
+    "icon": "\ud83e\uddc5",
     "unit": "1kg",
     "default_qty": 0.5,
     "in_default_basket": true
   },
   {
     "item": "Cowpea Whole - Average",
-    "display_name": "Cowpea Whole - Average",
+    "display_name": "Cowpea",
     "category": "Pulses",
+    "icon": "\ud83e\uded8",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -387,14 +435,16 @@
     "item": "Green Gram - Average",
     "display_name": "Green gram",
     "category": "Pulses",
+    "icon": "\ud83e\uded8",
     "unit": "1kg",
     "default_qty": 0.25,
     "in_default_basket": true
   },
   {
     "item": "Kadalai - Average",
-    "display_name": "Kadalai - Average",
+    "display_name": "Kadala (chickpea)",
     "category": "Pulses",
+    "icon": "\ud83e\uded8",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -403,38 +453,43 @@
     "item": "Mysore Dhall - (Average)",
     "display_name": "Mysore dhal",
     "category": "Pulses",
+    "icon": "\ud83e\uded8",
     "unit": "1kg",
     "default_qty": 1.0,
     "in_default_basket": true
   },
   {
     "item": "Mysore Dhall - No 1.(Large)",
-    "display_name": "Mysore Dhall - No 1.(Large)",
+    "display_name": "Mysore dhal (large)",
     "category": "Pulses",
+    "icon": "\ud83e\uded8",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Mysore Dhall - No 2.(Medium)",
-    "display_name": "Mysore Dhall - No 2.(Medium)",
+    "display_name": "Mysore dhal (medium)",
     "category": "Pulses",
+    "icon": "\ud83e\uded8",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Mysore Dhall - No 3.(Small)",
-    "display_name": "Mysore Dhall - No 3.(Small)",
+    "display_name": "Mysore dhal (small)",
     "category": "Pulses",
+    "icon": "\ud83e\uded8",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Nadu - Red",
-    "display_name": "Nadu - Red",
+    "display_name": "Nadu rice (red)",
     "category": "Rice",
+    "icon": "\ud83c\udf5a",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -443,6 +498,7 @@
     "item": "Nadu - White",
     "display_name": "Nadu rice (white)",
     "category": "Rice",
+    "icon": "\ud83c\udf5a",
     "unit": "1kg",
     "default_qty": 3.0,
     "in_default_basket": true
@@ -451,22 +507,25 @@
     "item": "Raw Red - (Average)",
     "display_name": "Red raw rice",
     "category": "Rice",
+    "icon": "\ud83c\udf5a",
     "unit": "1kg",
     "default_qty": 2.0,
     "in_default_basket": true
   },
   {
     "item": "Raw Red - No 1.",
-    "display_name": "Raw Red - No 1.",
+    "display_name": "Red raw rice (no. 1)",
     "category": "Rice",
+    "icon": "\ud83c\udf5a",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Raw White",
-    "display_name": "Raw White",
+    "display_name": "White raw rice",
     "category": "Rice",
+    "icon": "\ud83c\udf5a",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -475,14 +534,16 @@
     "item": "Samba - (Average)",
     "display_name": "Samba rice",
     "category": "Rice",
+    "icon": "\ud83c\udf5a",
     "unit": "1kg",
     "default_qty": 3.0,
     "in_default_basket": true
   },
   {
     "item": "Samba - No 1.",
-    "display_name": "Samba - No 1.",
+    "display_name": "Samba rice (no. 1)",
     "category": "Rice",
+    "icon": "\ud83c\udf5a",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -491,22 +552,25 @@
     "item": "Cinnamon",
     "display_name": "Cinnamon",
     "category": "Spices",
+    "icon": "\ud83e\udeb5",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Corriander",
-    "display_name": "Corriander",
+    "display_name": "Coriander",
     "category": "Spices",
+    "icon": "\ud83c\udf3f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Cummin Seed",
-    "display_name": "Cummin Seed",
+    "display_name": "Cumin seed",
     "category": "Spices",
+    "icon": "\ud83c\udf3f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -515,14 +579,16 @@
     "item": "Dried Chillies - No 1.",
     "display_name": "Dried chillies",
     "category": "Spices",
+    "icon": "\ud83c\udf36\ufe0f",
     "unit": "1kg",
     "default_qty": 0.25,
     "in_default_basket": true
   },
   {
     "item": "Fennel Seed",
-    "display_name": "Fennel Seed",
+    "display_name": "Fennel seed",
     "category": "Spices",
+    "icon": "\ud83c\udf3f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -531,6 +597,7 @@
     "item": "Garlic",
     "display_name": "Garlic",
     "category": "Spices",
+    "icon": "\ud83e\uddc4",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -539,14 +606,16 @@
     "item": "Gorakka",
     "display_name": "Gorakka",
     "category": "Spices",
+    "icon": "\ud83c\udf3f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Mathe Seed",
-    "display_name": "Mathe Seed",
+    "display_name": "Fenugreek (uluhal)",
     "category": "Spices",
+    "icon": "\ud83c\udf3f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -555,14 +624,16 @@
     "item": "Mustard",
     "display_name": "Mustard",
     "category": "Spices",
+    "icon": "\ud83c\udf3f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Pepper - Powder",
-    "display_name": "Pepper - Powder",
+    "display_name": "Pepper powder",
     "category": "Spices",
+    "icon": "\ud83c\udf3f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -571,14 +642,16 @@
     "item": "Tamarind",
     "display_name": "Tamarind",
     "category": "Spices",
+    "icon": "\ud83c\udf3f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Turmeric - Powder",
-    "display_name": "Turmeric - Powder",
+    "display_name": "Turmeric powder",
     "category": "Spices",
+    "icon": "\ud83c\udf3f",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -587,6 +660,7 @@
     "item": "Bread",
     "display_name": "Bread (450g loaf)",
     "category": "Staples",
+    "icon": "\ud83c\udf5e",
     "unit": "450g",
     "default_qty": 3.0,
     "in_default_basket": true
@@ -595,6 +669,7 @@
     "item": "Salt",
     "display_name": "Salt (1kg packet)",
     "category": "Staples",
+    "icon": "\ud83e\uddc2",
     "unit": "1kg pkt",
     "default_qty": 0.25,
     "in_default_basket": true
@@ -603,6 +678,7 @@
     "item": "Sugar",
     "display_name": "Sugar",
     "category": "Staples",
+    "icon": "\ud83c\udf6c",
     "unit": "1kg",
     "default_qty": 1.0,
     "in_default_basket": true
@@ -611,30 +687,34 @@
     "item": "Wheat Flour",
     "display_name": "Wheat flour",
     "category": "Staples",
+    "icon": "\ud83c\udf3e",
     "unit": "1kg",
     "default_qty": 1.0,
     "in_default_basket": true
   },
   {
     "item": "Ash Plantain",
-    "display_name": "Ash Plantain",
+    "display_name": "Ash plantain",
     "category": "Vegetables",
+    "icon": "\ud83c\udf4c",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Ash Pumpkin",
-    "display_name": "Ash Pumpkin",
+    "display_name": "Ash pumpkin",
     "category": "Vegetables",
+    "icon": "\ud83c\udf48",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Bandakka",
-    "display_name": "Bandakka",
+    "display_name": "Bandakka (okra)",
     "category": "Vegetables",
+    "icon": "\ud83e\udedb",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -643,22 +723,25 @@
     "item": "Beans - Green",
     "display_name": "Green beans",
     "category": "Vegetables",
+    "icon": "\ud83e\udedb",
     "unit": "1kg",
     "default_qty": 0.5,
     "in_default_basket": true
   },
   {
     "item": "BeetRoot",
-    "display_name": "BeetRoot",
+    "display_name": "Beetroot",
     "category": "Vegetables",
+    "icon": "\ud83c\udf60",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Bitter Guard",
-    "display_name": "Bitter Guard",
+    "display_name": "Bitter gourd",
     "category": "Vegetables",
+    "icon": "\ud83e\udd52",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -667,14 +750,16 @@
     "item": "Brinjal",
     "display_name": "Brinjal",
     "category": "Vegetables",
+    "icon": "\ud83c\udf46",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Cabbagge Seed",
-    "display_name": "Cabbagge Seed",
+    "display_name": "Cabbage",
     "category": "Vegetables",
+    "icon": "\ud83e\udd6c",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -683,6 +768,7 @@
     "item": "Capsicum",
     "display_name": "Capsicum",
     "category": "Vegetables",
+    "icon": "\ud83e\uded1",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -691,6 +777,7 @@
     "item": "Carrot",
     "display_name": "Carrot",
     "category": "Vegetables",
+    "icon": "\ud83e\udd55",
     "unit": "1kg",
     "default_qty": 0.5,
     "in_default_basket": true
@@ -699,6 +786,7 @@
     "item": "Cucumber",
     "display_name": "Cucumber",
     "category": "Vegetables",
+    "icon": "\ud83e\udd52",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -707,22 +795,25 @@
     "item": "Green Chillies",
     "display_name": "Green chillies",
     "category": "Vegetables",
+    "icon": "\ud83c\udf36\ufe0f",
     "unit": "1kg",
     "default_qty": 0.25,
     "in_default_basket": true
   },
   {
     "item": "Knol Khol",
-    "display_name": "Knol Khol",
+    "display_name": "Knol khol",
     "category": "Vegetables",
+    "icon": "\ud83e\udd6c",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Kohila Yams",
-    "display_name": "Kohila Yams",
+    "display_name": "Kohila yams",
     "category": "Vegetables",
+    "icon": "\ud83c\udf60",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -731,6 +822,7 @@
     "item": "Leeks",
     "display_name": "Leeks",
     "category": "Vegetables",
+    "icon": "\ud83c\udf31",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -739,22 +831,25 @@
     "item": "Limes",
     "display_name": "Limes",
     "category": "Vegetables",
+    "icon": "\ud83c\udf4b",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Long Beans",
-    "display_name": "Long Beans",
+    "display_name": "Long beans",
     "category": "Vegetables",
+    "icon": "\ud83e\udedb",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
   },
   {
     "item": "Raddish",
-    "display_name": "Raddish",
+    "display_name": "Radish",
     "category": "Vegetables",
+    "icon": "\ud83c\udf31",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -763,14 +858,16 @@
     "item": "Red Pumpkin",
     "display_name": "Pumpkin",
     "category": "Vegetables",
+    "icon": "\ud83c\udf83",
     "unit": "1kg",
     "default_qty": 1.0,
     "in_default_basket": true
   },
   {
     "item": "Snake Gourd",
-    "display_name": "Snake Gourd",
+    "display_name": "Snake gourd",
     "category": "Vegetables",
+    "icon": "\ud83e\udd52",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false
@@ -779,14 +876,16 @@
     "item": "Tomatoe - No 1.",
     "display_name": "Tomatoes",
     "category": "Vegetables",
+    "icon": "\ud83c\udf45",
     "unit": "1kg",
     "default_qty": 0.5,
     "in_default_basket": true
   },
   {
     "item": "Vetakolu",
-    "display_name": "Vetakolu",
+    "display_name": "Vetakolu (ridge gourd)",
     "category": "Vegetables",
+    "icon": "\ud83e\udd52",
     "unit": "1kg",
     "default_qty": 0.0,
     "in_default_basket": false

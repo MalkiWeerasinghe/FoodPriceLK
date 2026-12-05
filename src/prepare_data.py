@@ -103,6 +103,70 @@ def category_of(item: str) -> str:
             return cat
     return "Vegetables"
 
+
+# Readable names for the app (DCS labels keep their original spelling in the
+# `item` column). Default-basket items use the names in DEFAULT_BASKET.
+NICE_NAMES = {
+    "Ash Plantain": "Ash plantain", "Ash Pumpkin": "Ash pumpkin", "Bandakka": "Bandakka (okra)",
+    "BeetRoot": "Beetroot", "Bitter Guard": "Bitter gourd", "Cabbagge Seed": "Cabbage",
+    "Knol Khol": "Knol khol", "Kohila Yams": "Kohila yams", "Long Beans": "Long beans",
+    "Raddish": "Radish", "Snake Gourd": "Snake gourd", "Vetakolu": "Vetakolu (ridge gourd)",
+    "Kohila Leaves": "Kohila leaves", "Nivithi": "Nivithi (spinach, 500g)",
+    "Papaw": "Papaya", "Sour Plantain": "Sour plantain (banana)", "Anamalu": "Anamalu (banana)",
+    "Kolikuttu": "Kolikuttu (banana)",
+    "Coconut (Large)": "Coconut (large)", "Coconut (Medium)": "Coconut (medium)",
+    "Coconut (small)": "Coconut (small)",
+    "Chicken - Broiler": "Chicken (broiler, frozen)", "Egg - Red": "Eggs (brown)",
+    "Egg - White": "Eggs (white)",
+    "Dried Fish - Katta": "Dried fish - Katta", "Dried Fish - Salaya - Average": "Dried fish - Salaya",
+    "Maldive Fish": "Maldive fish",
+    "Corriander": "Coriander", "Cummin Seed": "Cumin seed", "Fennel Seed": "Fennel seed",
+    "Mathe Seed": "Fenugreek (uluhal)", "Pepper - Powder": "Pepper powder",
+    "Turmeric - Powder": "Turmeric powder",
+    "Potatoes - Local": "Potatoes (local)", "Potatoes - Imported": "Potatoes (imported)",
+    "Cowpea Whole - Average": "Cowpea", "Kadalai - Average": "Kadala (chickpea)",
+    "Mysore Dhall - No 1.(Large)": "Mysore dhal (large)",
+    "Mysore Dhall - No 2.(Medium)": "Mysore dhal (medium)",
+    "Mysore Dhall - No 3.(Small)": "Mysore dhal (small)",
+    "Nadu - Red": "Nadu rice (red)", "Raw Red - No 1.": "Red raw rice (no. 1)",
+    "Raw White": "White raw rice", "Samba - No 1.": "Samba rice (no. 1)",
+}
+def nice_name(item: str) -> str:
+    if item in NICE_NAMES:
+        return NICE_NAMES[item]
+    if item.startswith("Fresh Fish - "):            # "Fresh Fish - Paraw" -> "Fish - Paraw"
+        return "Fish - " + item.removeprefix("Fresh Fish - ")
+    return item
+
+
+# Icon for each item in the app (emoji); falls back to the category icon.
+CATEGORY_ICONS = {
+    "Rice": "🍚", "Staples": "🍞", "Pulses": "🫘", "Coconut": "🥥", "Meat & Eggs": "🍗",
+    "Fish": "🐟", "Spices": "🌿", "Onions & Potatoes": "🧅", "Leafy Greens": "🥬",
+    "Fruits": "🍌", "Vegetables": "🥕",
+}
+ICONS = {
+    "Bread": "🍞", "Wheat Flour": "🌾", "Sugar": "🍬", "Salt": "🧂",
+    "Coconut Oil": "🫙",
+    "Beef": "🥩", "Mutton": "🍖", "Pork": "🥓", "Chicken - Fresh": "🍗", "Chicken - Broiler": "🍗",
+    "Egg - (Average)": "🥚", "Egg - Red": "🥚", "Egg - White": "🥚",
+    "Fresh Fish - Prawns": "🦐", "Tin Fish": "🥫", "Dried Fish - Katta": "🐠",
+    "Dried Fish - Spratts": "🐠", "Dried Fish - Salaya - Average": "🐠",
+    "Dried Chillies - No 1.": "🌶️", "Garlic": "🧄", "Cinnamon": "🪵",
+    "Potatoes - Local": "🥔", "Potatoes - Imported": "🥔",
+    "Papaw": "🍈", "Pineapple": "🍍",
+    "Ash Plantain": "🍌", "Ash Pumpkin": "🍈", "Red Pumpkin": "🎃", "Bandakka": "🫛",
+    "Beans - Green": "🫛", "Long Beans": "🫛", "BeetRoot": "🍠", "Bitter Guard": "🥒",
+    "Brinjal": "🍆", "Cabbagge Seed": "🥬", "Capsicum": "🫑", "Carrot": "🥕",
+    "Cucumber": "🥒", "Green Chillies": "🌶️", "Knol Khol": "🥬", "Kohila Yams": "🍠",
+    "Leeks": "🌱", "Limes": "🍋", "Raddish": "🌱", "Snake Gourd": "🥒",
+    "Tomatoe - No 1.": "🍅", "Vetakolu": "🥒",
+}
+
+
+def icon_of(item: str, category: str) -> str:
+    return ICONS.get(item, CATEGORY_ICONS.get(category, "🛒"))
+
 # Forward-fill at most this many consecutive periods; longer gaps stay empty.
 MAX_FFILL = 4
 
@@ -151,9 +215,10 @@ def select_items(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     items = pd.DataFrame({"item": sorted(eligible)})
     items = items.merge(basket, on="item", how="left")
     items["in_default_basket"] = items.default_qty.notna()
-    items["display_name"] = items.display_name.fillna(items.item)
+    items["display_name"] = items.display_name.fillna(items.item.map(nice_name))
     items["default_qty"] = items.default_qty.fillna(0)
     items["category"] = items.item.map(category_of)
+    items["icon"] = [icon_of(i, c) for i, c in zip(items.item, items.category)]
     items["coverage"] = items.item.map(stats.coverage).round(3)
     return df[df.item.isin(eligible)].copy(), items
 
@@ -299,7 +364,7 @@ def save_items(items: pd.DataFrame, clean: pd.DataFrame,
     """All predictable items for the app; `in_default_basket` marks the 25
     items (with default weekly quantities) the app starts with."""
     units = clean.groupby("item").unit.first()
-    out = [dict(item=r.item, display_name=r.display_name, category=r.category,
+    out = [dict(item=r.item, display_name=r.display_name, category=r.category, icon=r.icon,
                 unit=units[r.item], default_qty=float(r.default_qty),
                 in_default_basket=bool(r.in_default_basket))
            for r in items.sort_values(["category", "item"]).itertuples()]
