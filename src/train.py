@@ -67,17 +67,8 @@ SEED = 42
 TRAIN_END, VALID_YEAR, TEST_YEAR = 2024, 2025, 2026
 CV_YEARS = [2023, 2024, 2025]          # expanding-window validation folds
 
-CAT_FEATURES = ["item", "category"]
-NUM_FEATURES = [
-    "lag_1_r", "lag_2_r", "lag_3_r", "lag_4_r", "lag_8_r", "lag_12_r", "lag_48_r",
-    "roll_mean_4_r", "roll_mean_12_r", "roll_std_4_r", "roll_std_12_r",
-    "pct_change_1", "pct_change_4", "pct_change_48", "price_vs_roll12",
-    "min_r", "max_r", "range_spread",
-    "basket_pct_change_1", "category_pct_change_1",
-    "target_month", "target_week", "month_sin", "month_cos",
-    "is_new_year_month", "is_festive_dec", "was_imputed",
-]
-FEATURES = CAT_FEATURES + NUM_FEATURES
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from model_utils import CAT_FEATURES, FEATURES, NUM_FEATURES, add_model_features  # noqa: E402
 
 
 # ----------------------------------------------------------------------------
@@ -86,19 +77,8 @@ FEATURES = CAT_FEATURES + NUM_FEATURES
 
 def load_data() -> pd.DataFrame:
     df = pd.read_csv(DATA / "features.csv", parse_dates=["date"])
-    df = df[df.price.notna() & df.lag_12.notna()].copy()       # need 12 weeks of history
-
-    # Scale-free versions of the level features: ratio to the current price.
-    for c in ["lag_1", "lag_2", "lag_3", "lag_4", "lag_8", "lag_12", "lag_48",
-              "roll_mean_4", "roll_mean_12"]:
-        df[f"{c}_r"] = np.log(df[c] / df.price)
-    df["roll_std_4_r"] = df.roll_std_4 / df.price
-    df["roll_std_12_r"] = df.roll_std_12 / df.price
-    df["min_r"] = np.log(df.price_min / df.price)
-    df["max_r"] = np.log(df.price_max / df.price)
-
-    for c in CAT_FEATURES:
-        df[c] = df[c].astype("category")
+    df = df[df.price.notna() & df.lag_12.notna()]               # need 12 weeks of history
+    df = add_model_features(df)                                  # scale-free inputs
     df["target_year"] = 2000 + df.target_period // 48
     df["y"] = np.log(df.target_price / df.price)
     return df.replace([np.inf, -np.inf], np.nan)
@@ -159,7 +139,9 @@ def fit_cat(params, tr, va=None, n_estimators=None):
     model = CatBoostRegressor(
         iterations=n_estimators or MAX_TREES, random_seed=SEED, verbose=False,
         cat_features=CAT_FEATURES, eval_metric="MAE", thread_count=-1,
-        one_hot_max_size=128, border_count=64, **params)
+        one_hot_max_size=128, border_count=64,
+        allow_writing_files=False,          # no catboost_info/ log folders
+        **params)
     if va is not None:
         model.fit(tr[FEATURES], tr.y, eval_set=(va[FEATURES], va.y),
                   early_stopping_rounds=EARLY_STOP, use_best_model=True)
@@ -266,6 +248,27 @@ def basket_metrics(t: pd.DataFrame) -> dict:
         "naive_basket_MAPE_pct": float(((t.naive_cost - t.actual_cost).abs() / t.actual_cost).mean() * 100),
         "weeks": int(len(t)),
     }
+
+
+def export_for_app(kind, lgb_model, cat_model, df, data):
+    """Save the deployed model in each library's own format (no pickle), so
+    the app needs neither scikit-learn nor matching library versions."""
+    files = {}
+    if lgb_model is not None:
+        lgb_model.booster_.save_model(str(MODELS / "lgbm_model.txt"))
+        files["lightgbm"] = "lgbm_model.txt"
+    if cat_model is not None:
+        cat_model.save_model(str(MODELS / "catboost_model.cbm"))
+        files["catboost"] = "catboost_model.cbm"
+    meta = {
+        "kind": kind,
+        "files": files,
+        "features": FEATURES,
+        "categories": {c: [str(x) for x in df[c].cat.categories] for c in CAT_FEATURES},
+        "target": "log(next_price / price)",
+        "trained_through": str(data.date.max().date()),
+    }
+    (MODELS / "model_meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
 
 
 def print_table(title: str, results: dict):
@@ -376,6 +379,7 @@ def main(argv=None) -> int:
         "target": "log(next_price / price)",
         "trained_through": str(data.date.max().date()),
     }, MODELS / "foodprice_model.joblib")
+    export_for_app(chosen, final_lgb, final_cat, df, data)
 
     # --- Reports ---------------------------------------------------------------
     (REPORTS / "best_params.json").write_text(json.dumps({
