@@ -1,0 +1,45 @@
+Rows: train 22457 | valid 4752 | test 4356 | items 99
+Tuning LightGBM (25 trials x 3 folds)...
+  best CV MAE(log) 0.04257  n_estimators 292  {'objective': 'regression_l1', 'learning_rate': 0.1058465985789381, 'num_leaves': 165, 'min_child_samples': 266, 'colsample_bytree': 0.8422445172146286, 'subsample': 0.8099659186676721, 'subsample_freq': 1, 'reg_alpha': 0.5359558662607302, 'reg_lambda': 0.019049630503518097}
+Tuning CatBoost (10 trials x 3 folds)...
+  best CV MAE(log) 0.04277  n_estimators 431  {'loss_function': 'MAE', 'learning_rate': 0.031194713369389154, 'depth': 8, 'l2_leaf_reg': 16.967533607196547, 'random_strength': 0.22948683681130552}
+
+Validation 2025 (trained on <= 2024)
+  model               MAE Rs   RMSE Rs   MAPE %   MASE  Dir %
+  naive                34.10     75.37     4.29  1.000      -
+  moving_avg_4         45.67     99.29     6.07  1.340   53.9
+  ridge                34.93     75.13     4.40  1.024   51.4
+  lightgbm             32.86     71.45     4.18  0.964   58.0
+  catboost             33.24     72.66     4.22  0.975   56.9
+  ensemble             32.87     71.76     4.18  0.964   58.0
+  -> chosen on validation: lightgbm
+
+Test 2026 (trained on <= 2025)
+  model               MAE Rs   RMSE Rs   MAPE %   MASE  Dir %
+  naive                24.19     56.20     2.99  1.000      -
+  moving_avg_4         36.04     76.10     4.84  1.490   51.7
+  ridge                24.92     56.18     3.01  1.030   54.4
+  lightgbm             23.76     54.50     2.90  0.982   58.7
+  catboost             23.58     54.82     2.87  0.975   57.9
+  ensemble             23.43     54.42     2.86  0.969   59.2
+
+Default basket total (2026, 44 weeks): lightgbm MAPE 1.07% (MAE Rs 112) | naive MAPE 1.16% (MAE Rs 121)
+
+MAPE % by category (test):
+model              naive  ridge  lightgbm
+category                                 
+Coconut             1.78   1.97      1.75
+Fish                3.47   3.57      3.54
+Fruits              3.34   3.33      3.13
+Leafy Greens        2.27   2.34      2.19
+Meat & Eggs         2.14   2.21      2.02
+Onions & Potatoes   3.07   3.02      3.04
+Pulses              1.57   1.65      1.51
+Rice                0.81   1.04      0.82
+Spices              1.60   1.79      1.56
+Staples             1.03   1.20      1.08
+Vegetables          5.61   5.34      5.35
+
+Saved model -> C:\Users\malit\Desktop\FoodPriceLK\models\foodprice_model.joblib (lightgbm, trained through 2026-11-21)
+Reports     -> C:\Users\malit\Desktop\FoodPriceLK\reports   (908s)
+exit 0

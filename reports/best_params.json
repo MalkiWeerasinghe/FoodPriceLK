@@ -1,0 +1,24 @@
+{
+  "lightgbm": {
+    "objective": "regression_l1",
+    "learning_rate": 0.1058465985789381,
+    "num_leaves": 165,
+    "min_child_samples": 266,
+    "colsample_bytree": 0.8422445172146286,
+    "subsample": 0.8099659186676721,
+    "subsample_freq": 1,
+    "reg_alpha": 0.5359558662607302,
+    "reg_lambda": 0.019049630503518097,
+    "n_estimators": 292,
+    "cv_mae_log": 0.04256563610182818
+  },
+  "catboost": {
+    "loss_function": "MAE",
+    "learning_rate": 0.031194713369389154,
+    "depth": 8,
+    "l2_leaf_reg": 16.967533607196547,
+    "random_strength": 0.22948683681130552,
+    "n_estimators": 431,
+    "cv_mae_log": 0.04277091561570534
+  }
+}
