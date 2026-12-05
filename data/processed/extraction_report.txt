@@ -1,0 +1,146 @@
+Reports parsed : 325
+Rows written   : 37797  ->  C:\Users\malit\Desktop\FoodPriceLK\data\processed\weekly_prices.csv
+Distinct items : 124
+Rows with this-week price missing: 1246
+
+Items (reports seen / reports with a price / first / last / units):
+  Anamalu                                        325  325  2020-01-07  2026-11-28  1kg
+  B.Onions - Imported                            325  325  2020-01-07  2026-11-28  1kg
+  Ash Pumpkin                                    325  320  2020-01-07  2026-11-28  1kg
+  Ash Plantain                                   325  325  2020-01-07  2026-11-28  1kg
+  Beans - Butter                                 325  300  2020-01-07  2026-11-28  1kg
+  Bandakka                                       325  325  2020-01-07  2026-11-28  1kg
+  Beans - Green                                  325  325  2020-01-07  2026-11-28  1kg
+  B.Onions - Local                               325   71  2020-01-07  2026-11-28  1kg
+  Bitter Guard                                   325  325  2020-01-07  2026-11-28  1kg
+  Bread                                          325  325  2020-01-07  2026-11-28  450g
+  BeetRoot                                       325  325  2020-01-07  2026-11-28  1kg
+  Beef                                           325  325  2020-01-07  2026-11-28  1kg
+  Chicken - Fresh                                325  325  2020-01-07  2026-11-28  1kg
+  Cinnamon                                       325  325  2020-01-07  2026-11-28  1kg
+  Coconut (Large)                                325  325  2020-01-07  2026-11-28  each
+  Chicken - Broiler                              325  325  2020-01-07  2026-11-28  1kg
+  Brinjal                                        325  325  2020-01-07  2026-11-28  1kg
+  Carrot                                         325  325  2020-01-07  2026-11-28  1kg
+  Capsicum                                       325  325  2020-01-07  2026-11-28  1kg
+  Cabbagge Seed                                  325  325  2020-01-07  2026-11-28  1kg
+  Coconut (Medium)                               325  325  2020-01-07  2026-11-28  each
+  Cummin Seed                                    325  325  2020-01-07  2026-11-28  1kg
+  Cucumber                                       325  325  2020-01-07  2026-11-28  1kg
+  Cowpea Whole - Average                         325  325  2020-01-07  2026-11-28  1kg
+  Corriander                                     325  325  2020-01-07  2026-11-28  1kg
+  Coconut Oil                                    325  325  2020-01-07  2026-11-28  750ml
+  Coconut - Average                              325  325  2020-01-07  2026-11-28  each
+  Coconut (small)                                325  325  2020-01-07  2026-11-28  each
+  Fresh Fish - Prawns                            325  324  2020-01-07  2026-11-28  1kg
+  Fresh Fish - Hurulla                           325  321  2020-01-07  2026-11-28  1kg
+  Fresh Fish - Kelewella                         325  324  2020-01-07  2026-11-28  1kg
+  Fresh Fish - Linna                             325  324  2020-01-07  2026-11-28  1kg
+  Fresh Fish - Mora                              325  320  2020-01-07  2026-11-28  1kg
+  Fresh Fish - Mullet                            325  323  2020-01-07  2026-11-28  1kg
+  Fresh Fish - Parati                            325  322  2020-01-07  2026-11-28  1kg
+  Dried Chillies - No 1.                         325  325  2020-01-07  2026-11-28  1kg
+  Dried Fish - Katta                             325  325  2020-01-07  2026-11-28  1kg
+  Dried Fish - Spratts                           325  325  2020-01-07  2026-11-28  1kg
+  Drumstick                                      325  297  2020-01-07  2026-11-28  1kg
+  Egg - (Average)                                325  324  2020-01-07  2026-11-28  each
+  Egg - White                                    325  324  2020-01-07  2026-11-28  each
+  Egg - Red                                      325  320  2020-01-07  2026-11-28  each
+  Fennel Seed                                    325  325  2020-01-07  2026-11-28  1kg
+  Fresh Fish - Balaya                            325  319  2020-01-07  2026-11-28  1kg
+  Garlic                                         325  325  2020-01-07  2026-11-28  1kg
+  Fresh Fish - Salaya                            325  324  2020-01-07  2026-11-28  1kg
+  Fresh Fish - Small Mullet                      325  323  2020-01-07  2026-11-28  1kg
+  Fresh Fish - Thalapath                         325  324  2020-01-07  2026-11-28  1kg
+  Gotukola                                       325  325  2020-01-07  2026-11-28  bunch
+  Gorakka                                        325  325  2020-01-07  2026-11-28  1kg
+  Green Chillies                                 325  325  2020-01-07  2026-11-28  1kg
+  Fresh Fish - Paraw                             325  324  2020-01-07  2026-11-28  1kg
+  Kohila Yams                                    325  325  2020-01-07  2026-11-28  1kg
+  Kolikuttu                                      325  325  2020-01-07  2026-11-28  1kg
+  Kohila Leaves                                  325  325  2020-01-07  2026-11-28  bunch
+  Knol Khol                                      325  325  2020-01-07  2026-11-28  1kg
+  Kankun                                         325  325  2020-01-07  2026-11-28  bunch
+  Kathurumurunga                                 325  325  2020-01-07  2026-11-28  bunch
+  Kadalai - Average                              325  325  2020-01-07  2026-11-28  1kg
+  Green Gram - Average                           325  325  2020-01-07  2026-11-28  1kg
+  Tomatoe - No 1.                                325  325  2020-01-07  2026-11-28  1kg
+  Tamarind                                       325  325  2020-01-07  2026-11-28  1kg
+  Thampala                                       325  325  2020-01-07  2026-11-28  bunch
+  Tin Fish                                       325  325  2020-01-07  2026-11-28  425g
+  Snake Gourd                                    325  325  2020-01-07  2026-11-28  1kg
+  Sarana                                         325  325  2020-01-07  2026-11-28  bunch
+  Sour Plantain                                  325  325  2020-01-07  2026-11-28  1kg
+  Sugar                                          325  325  2020-01-07  2026-11-28  1kg
+  Long Beans                                     325  325  2020-01-07  2026-11-28  1kg
+  Leeks                                          325  325  2020-01-07  2026-11-28  1kg
+  Limes                                          325  325  2020-01-07  2026-11-28  1kg
+  Mutton                                         325  325  2020-01-07  2026-11-28  1kg
+  Mukunuwenna                                    325  325  2020-01-07  2026-11-28  bunch
+  Mustard                                        325  325  2020-01-07  2026-11-28  1kg
+  Mathe Seed                                     325  325  2020-01-07  2026-11-28  1kg
+  Maldive Fish                                   325  325  2020-01-07  2026-11-28  1kg
+  Nivithi                                        325  325  2020-01-07  2026-11-28  500g
+  Nadu - Red                                     325  324  2020-01-07  2026-11-28  1kg
+  Nadu - White                                   325  324  2020-01-07  2026-11-28  1kg
+  Samba - No 2.                                  325   66  2020-01-07  2026-11-28  1kg
+  Raw Red - No 2.                                325  160  2020-01-07  2026-11-28  1kg
+  Raw Red - No 1.                                325  325  2020-01-07  2026-11-28  1kg
+  Raw White                                      325  325  2020-01-07  2026-11-28  1kg
+  Red Onions - Average                           325  325  2020-01-07  2026-11-28  1kg
+  Raddish                                        325  325  2020-01-07  2026-11-28  1kg
+  Raw Red - (Average)                            325  325  2020-01-07  2026-11-28  1kg
+  Potatoes - Imported                            325  325  2020-01-07  2026-11-28  1kg
+  Potatoes - Local                               325  325  2020-01-07  2026-11-28  1kg
+  Pork                                           325  311  2020-01-07  2026-11-28  1kg
+  Pineapple                                      325  325  2020-01-07  2026-11-28  1kg
+  Pepper - Powder                                325  325  2020-01-07  2026-11-28  1kg
+  Papaw                                          325  325  2020-01-07  2026-11-28  1kg
+  Vetakolu                                       325  325  2020-01-07  2026-11-28  1kg
+  Turmeric - Powder                              325  313  2020-01-07  2026-11-28  1kg
+  Wheat Flour                                    325  325  2020-01-07  2026-11-28  1kg
+  Red Pumpkin                                    325  325  2020-01-07  2026-11-28  1kg
+  Samba - (Average)                              325  325  2020-01-07  2026-11-28  1kg
+  Samba - No 1.                                  325  325  2020-01-07  2026-11-28  1kg
+  Arecanuts (Medium)                             324  324  2020-01-07  2026-11-28  100nuts
+  Arecanuts (Average)                            324  324  2020-01-07  2026-11-28  100nuts
+  Mysore Dhall - No 3.(Small)                    324  321  2020-01-07  2026-11-28  1kg
+  Salt                                           324  323  2020-01-07  2026-11-28  1kg pkt
+  Mysore Dhall - No 1.(Large)                    324  324  2020-01-07  2026-11-28  1kg
+  Mysore Dhall - (Average)                       324  324  2020-01-07  2026-11-28  1kg
+  Arecanuts (Small)                              324  322  2020-01-07  2026-11-28  100nuts
+  Dried Fish - Salaya - Average                  323  323  2020-01-07  2026-11-28  1kg
+  Mysore Dhall - No 2.(Medium)                   323  323  2020-01-07  2026-11-28  1kg
+  Betel Leaves (Small)                           267  267  2021-01-07  2026-11-28  100leaves
+  Betel Leaves (Medium)                          267  267  2021-01-07  2026-11-28  100leaves
+  Betel Leaves (Average)                         267  267  2021-01-07  2026-11-28  100leaves
+  Lactogen - II                                  266  266  2020-01-07  2026-11-28  300g,400g
+  Lactogen - I                                   266  266  2020-01-07  2026-11-28  300g,400g
+  Anchor                                         265  259  2020-01-07  2026-11-28  400g
+  Ponni Samba Imported                           233  222  2021-12-14  2026-11-28  1kg
+  Raw Red - Imported                             231   24  2022-01-07  2026-11-28  1kg
+  Nadu - White Imported                          173   65  2021-12-14  2026-11-28  1kg
+  Raw White Imported                             172   91  2021-12-14  2026-11-28  1kg
+  Pelwatta                                       157  157  2022-05-07  2026-11-28  400g
+  Lakspray                                       109   99  2020-01-07  2022-04-28  400g
+  Highland                                       109   93  2020-01-07  2022-04-28  400g
+  Maliban                                         74   72  2022-05-07  2026-11-28  400g
+  Milk Powder - Imported                          59   59  2024-05-14  2025-08-07  400g
+  Infant Milk Powder                              59   59  2024-05-14  2025-08-07  300g
+  Milk Powder - Local                             59   59  2024-05-14  2025-08-07  400g
+
+Problems:
+TITLE MISMATCH DCSB-WRP-2020-10-W3.pdf: PDF title says (2020, None, 3)
+TITLE MISMATCH DCSB-WRP-2024-01-W4.pdf: PDF title says (2023, 1, 4)
+WARN DCSB-WRP-2025-09-W2.pdf page 2: unplaced value '1' on row 'B.Onions - Local'
+TRUNCATED LABEL 'Betel Leaves (Average' -> 'Betel Leaves (Average)'
+TRUNCATED LABEL 'Cowpea Whole - Averag' -> 'Cowpea Whole - Average'
+TRUNCATED LABEL 'Dried Fish - Salaya - Ave' -> 'Dried Fish - Salaya - Average'
+TRUNCATED LABEL 'Dried Fish - Salaya - Averag' -> 'Dried Fish - Salaya - Average'
+TRUNCATED LABEL 'Fresh Fish - Small Mulle' -> 'Fresh Fish - Small Mullet'
+TRUNCATED LABEL 'Mysore Dhall - (Averag' -> 'Mysore Dhall - (Average)'
+TRUNCATED LABEL 'Mysore Dhall - No 1.(La' -> 'Mysore Dhall - No 1.(Large)'
+TRUNCATED LABEL 'Mysore Dhall - No 1.(Large' -> 'Mysore Dhall - No 1.(Large)'
+TRUNCATED LABEL 'Mysore Dhall - No 2.(Med' -> 'Mysore Dhall - No 2.(Medium)'
+TRUNCATED LABEL 'Mysore Dhall - No 2.(Medium' -> 'Mysore Dhall - No 2.(Medium)'
+TRUNCATED LABEL 'Mysore Dhall - No 3.(Sma' -> 'Mysore Dhall - No 3.(Small)'
