@@ -54,22 +54,122 @@ st.set_page_config(page_title="FoodPrice LK", page_icon="🛒", layout="wide")
 
 st.markdown("""
 <style>
-/* Summary bar stays visible while scrolling through the item cards */
-.st-key-summary {
-    position: sticky; top: 3.75rem; z-index: 50;
-    background: var(--background-color, #ffffff);
-    padding: 0.4rem 0 0.2rem 0; border-bottom: 1px solid rgba(49,51,63,0.12);
+:root { --ink:#1b2e25; --muted:#66786d; --brand:#2d6a4f; --brand-dark:#1b4332;
+        --leaf:#40916c; --mint:#95d5b2; --sand:#eaf3ec; --line:#d6e5da; }
+.block-container { padding-top: 4.6rem; max-width: 1280px; }
+[data-testid="stHeader"] { background: rgba(246,250,246,.85); backdrop-filter: blur(6px); }
+
+/* ---------- hero banner ---------- */
+.hero {
+    position: relative; overflow: hidden; border-radius: 1.4rem; color: #fff;
+    padding: 1.9rem 2.2rem 1.7rem 2.2rem; margin-bottom: 1.1rem;
+    background: radial-gradient(circle at 88% 15%, rgba(233,196,106,.38) 0, transparent 36%),
+                radial-gradient(circle at 10% 110%, rgba(149,213,178,.30) 0, transparent 40%),
+                linear-gradient(120deg, #081c15 0%, #1b4332 45%, #2d6a4f 75%, #40916c 100%);
+    box-shadow: 0 12px 30px -12px rgba(27,67,50,.6);
 }
-.item-icon  { font-size: 3.2rem; line-height: 1.1; text-align: center; margin: 0.2rem 0 0.4rem 0; }
-.item-name  { font-weight: 600; font-size: 1.02rem; min-height: 2.6em; line-height: 1.25; }
-.item-unit  { color: #6c757d; font-size: 0.85rem; }
-.item-price { font-size: 0.95rem; margin: 0.35rem 0 0.1rem 0; }
-.item-pred  { font-size: 0.95rem; }
-.up   { color: #c1121f; font-weight: 600; }
-.down { color: #2a9d8f; font-weight: 600; }
-.flat { color: #6c757d; font-weight: 600; }
-.badge { background: #fde8eb; color: #c1121f; border-radius: 0.6rem; padding: 0 0.45rem;
-         font-size: 0.72rem; font-weight: 600; margin-left: 0.3rem; }
+.hero::after { content:"🥥 🌶️ 🍚 🐟 🥕 🍌"; position:absolute; right:1.8rem; top:1.5rem;
+               font-size:1.7rem; letter-spacing:.3rem; opacity:.28; }
+@media (max-width: 1100px) { .hero::after { display:none; } }
+.hero h1 { color:#fff; font-size:2.35rem; font-weight:700; margin:0; padding:0; line-height:1.15; }
+.hero p  { color:rgba(255,255,255,.88); font-size:1.02rem; margin:.35rem 0 .9rem 0; }
+.chip { display:inline-block; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28);
+        backdrop-filter: blur(4px); border-radius:999px; padding:.22rem .8rem; margin:0 .4rem .3rem 0;
+        font-size:.83rem; font-weight:500; }
+
+/* ---------- sticky summary tiles ---------- */
+.st-key-summary { position: sticky; top: 3.75rem; z-index: 50; background: #f6faf6;
+                  padding: .35rem 0 .55rem 0; }
+.tiles { display:grid; grid-template-columns: repeat(4, 1fr); gap:.8rem; }
+.tile { background:#fff; border:1px solid var(--line); border-radius:1rem; padding:.8rem 1rem;
+        box-shadow:0 2px 10px -6px rgba(43,45,66,.25); }
+.tile .lbl { color:var(--muted); font-size:.8rem; font-weight:500; }
+.tile .val { color:var(--ink); font-size:1.45rem; font-weight:700; line-height:1.3; }
+.tile .sub { font-size:.8rem; color:var(--muted); }
+.tile.accent { background:linear-gradient(135deg,#40916c,#1b4332); border:none; }
+.tile.accent .lbl, .tile.accent .sub { color:rgba(255,255,255,.85); }
+.tile.accent .val { color:#fff; }
+@media (max-width: 800px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
+
+/* ---------- tabs as pills ---------- */
+.stTabs [role="tablist"] { gap:.4rem; flex-wrap:wrap; border:none; box-shadow:none; padding-bottom:.3rem; }
+.stTabs [data-testid="stTab"] { background:#fff; border:1px solid var(--line); border-radius:999px;
+    padding:.3rem .95rem; height:auto; transition: background .15s ease; }
+.stTabs [data-testid="stTab"]:hover { background:var(--sand); }
+.stTabs [data-testid="stTab"][data-selected="true"] { background:var(--ink); border-color:var(--ink); }
+.stTabs [data-testid="stTab"][data-selected="true"] p { color:#fff !important; }
+.stTabs .react-aria-SelectionIndicator { display:none !important; }
+
+/* ---------- item cards ---------- */
+[class*="st-key-card_"] { background:#fff; border-radius:1.1rem !important;
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+[class*="st-key-card_"]:hover { transform: translateY(-4px);
+    box-shadow: 0 14px 28px -14px rgba(43,45,66,.35); }
+[class*="st-key-card_in_"] { border-color: var(--brand) !important;
+    box-shadow: 0 0 0 1px var(--brand), 0 8px 20px -14px rgba(45,106,79,.6); }
+[class*="st-key-card_"] img { border-radius:.8rem; aspect-ratio:1/1; object-fit:cover; }
+.item-icon  { font-size:3.6rem; line-height:1; text-align:center; padding:1.2rem 0;
+              background:var(--sand); border-radius:.8rem; }
+.item-name  { font-weight:600; font-size:1rem; min-height:2.5em; line-height:1.25; margin-top:.15rem; }
+.item-unit  { color:var(--muted); font-size:.8rem; margin-bottom:.45rem; }
+.prices { display:flex; justify-content:space-between; align-items:flex-end;
+          background:var(--sand); border-radius:.7rem; padding:.45rem .6rem; }
+.prices .k { color:var(--muted); font-size:.72rem; }
+.prices .v { font-weight:700; font-size:1rem; }
+.pill { display:inline-block; border-radius:999px; padding:.05rem .5rem; font-size:.75rem; font-weight:600; }
+.up   { color:#b42318; } .pill.up   { background:#fde8e6; }
+.down { color:#1b7a4a; } .pill.down { background:#d8f3dc; }
+.flat { color:#6c757d; } .pill.flat { background:#eceff1; }
+.item-unit .badge { float:right; }
+.badge { background:#fff3d6; color:#9a6400; border-radius:999px; padding:.05rem .5rem;
+         font-size:.68rem; font-weight:600; }
+
+/* ---------- guided steps ---------- */
+.steps { display:grid; grid-template-columns: repeat(3, 1fr); gap:.8rem; margin:0 0 1rem 0; }
+.step { display:flex; gap:.75rem; align-items:center; background:#fff; border:1px solid var(--line);
+        border-radius:1rem; padding:.7rem .9rem; }
+.num { flex:0 0 2.1rem; height:2.1rem; border-radius:50%; background:var(--brand); color:#fff;
+       display:flex; align-items:center; justify-content:center; font-weight:700; }
+.step b { display:block; font-size:.95rem; }
+.step span { color:var(--muted); font-size:.8rem; line-height:1.3; display:block; }
+.step-title { display:flex; align-items:center; gap:.6rem; font-size:1.25rem; font-weight:700;
+              margin:.4rem 0 .1rem 0; }
+.step-title .num { flex-basis:1.9rem; height:1.9rem; font-size:.95rem; }
+.step-hint { color:var(--muted); font-size:.88rem; margin:0 0 .7rem 0; }
+.st-key-step1 { background:#fff; border:1px solid var(--line); border-radius:1.1rem;
+                padding:1rem 1.3rem .6rem 1.3rem; margin-bottom:.8rem; }
+.next-hint { background:#e9f5ec; border:1px dashed #95d5b2; color:#1b4332; border-radius:.9rem;
+             padding:.75rem 1rem; margin-top:1rem; font-size:.92rem; }
+@media (max-width: 800px) { .steps { grid-template-columns: 1fr; } }
+
+/* ---------- plain-language tabs ---------- */
+.thumb { border-radius:.7rem; object-fit:cover; flex:0 0 auto; }
+.thumb-icon { background:var(--sand); display:flex; align-items:center; justify-content:center; font-size:1.6rem; }
+.story { display:flex; gap:1.1rem; align-items:flex-start; background:#fff; border:1px solid var(--line);
+         border-radius:1.1rem; padding:1rem 1.2rem; margin:.4rem 0 1rem 0; }
+.story-title { font-size:1.2rem; font-weight:700; }
+.story p { margin:.3rem 0 .5rem 0; line-height:1.6; }
+.tip { background:#fff8e6; border-radius:.7rem; padding:.45rem .8rem; font-size:.9rem; color:#7a5300; }
+.alert-head { font-weight:700; font-size:1.1rem; padding:.55rem .9rem; border-radius:.8rem; margin-bottom:.5rem; }
+.alert-head span { font-weight:500; font-size:.8rem; margin-left:.5rem; opacity:.8; }
+.up-head { background:#fde8e6; color:#b42318; } .down-head { background:#d8f3dc; color:#1b4332; }
+.alert-row { display:flex; gap:.8rem; align-items:center; background:#fff; border:1px solid var(--line);
+             border-radius:.9rem; padding:.5rem .7rem; margin-bottom:.45rem; }
+.alert-main { flex:1; line-height:1.35; }
+.alert-chg { text-align:right; line-height:1.5; }
+.badge.mine { background:#d8f3dc; color:#1b4332; margin-left:.4rem; }
+.explain { display:grid; grid-template-columns:repeat(3,1fr); gap:.9rem; margin:.3rem 0 1rem 0; }
+.ex-card { background:#fff; border:1px solid var(--line); border-radius:1.1rem; padding:1rem 1.1rem; }
+.ex-card p { color:#4a4e5a; font-size:.9rem; line-height:1.55; margin:.35rem 0 0 0; }
+.ex-icon { font-size:1.8rem; margin-bottom:.2rem; }
+@media (max-width: 800px) { .explain { grid-template-columns:1fr; } .story { flex-direction:column; } }
+
+/* ---------- metrics elsewhere, sidebar, footer ---------- */
+[data-testid="stMetric"] { background:#fff; border:1px solid var(--line); border-radius:1rem;
+                           padding:.7rem 1rem; }
+[data-testid="stSidebar"] { background: linear-gradient(180deg,#d8f3dc 0%,#f6faf6 100%); }
+.footer { text-align:center; color:var(--muted); font-size:.8rem; margin-top:2.5rem;
+          padding-top:1rem; border-top:1px solid var(--line); }
 </style>
 """, unsafe_allow_html=True)
 
@@ -157,10 +257,10 @@ def rs(x: float) -> str:
 
 def change_html(pct: float) -> str:
     if pct > 0.05:
-        return f"<span class='up'>▲ {pct:.1f}%</span>"
+        return f"<span class='pill up'>▲ {pct:.1f}%</span>"
     if pct < -0.05:
-        return f"<span class='down'>▼ {abs(pct):.1f}%</span>"
-    return "<span class='flat'>● 0.0%</span>"
+        return f"<span class='pill down'>▼ {abs(pct):.1f}%</span>"
+    return "<span class='pill flat'>● 0.0%</span>"
 
 
 # ----------------------------------------------------------------------------
@@ -231,14 +331,10 @@ high_total = float((basket.qty * basket.high).sum())
 # ----------------------------------------------------------------------------
 
 with st.sidebar:
-    st.header("🏠 Household")
-    st.slider("Household size (people)", 1, 10, key="household", on_change=on_household_change,
-              help="Quantities are scaled when you change the household size.")
-    c1, c2 = st.columns(2)
-    c1.button("↺ Default basket", width="stretch",
-              on_click=lambda: default_quantities(st.session_state.household),
-              help="Reset to the 25 essential items with typical quantities.")
-    c2.button("✕ Clear all", width="stretch", on_click=clear_basket)
+    st.header("🧭 How to use")
+    st.markdown("1. **Household:** set how many people you buy food for.\n"
+                "2. **Choose items:** adjust weekly quantities on the item cards.\n"
+                "3. **My basket:** see your list and next week's total cost.")
     st.divider()
     st.caption(f"Latest DCS report: **{this_week}**  \nPredicting: **{next_week}** "
                f"(week of {next_date:%d %b %Y})")
@@ -250,25 +346,76 @@ with st.sidebar:
 # Header + summary bar
 # ----------------------------------------------------------------------------
 
-st.title("🛒 FoodPrice LK")
-st.caption(f"Next week's food prices in Colombo ({next_week}, week of {next_date:%d %B %Y}) "
-           f"and what your weekly basket will cost.")
+st.markdown(f"""
+<div class="hero">
+  <h1>🛒 FoodPrice LK</h1>
+  <p>Next week's essential food prices in Colombo, and what your household basket will cost.</p>
+  <span class="chip">📍 Colombo District</span>
+  <span class="chip">📅 Latest report {this_week}</span>
+  <span class="chip">🔮 Predicting week of {next_date:%d %b %Y}</span>
+  <span class="chip">🥗 {len(pred)} items</span>
+</div>
+""", unsafe_allow_html=True)
+
+st.markdown("""
+<div class="steps">
+  <div class="step"><div class="num">1</div><div><b>Tell us your household</b>
+    <span>How many people you buy food for</span></div></div>
+  <div class="step"><div class="num">2</div><div><b>Choose items &amp; amounts</b>
+    <span>Typical quantities are pre-filled; change any of them</span></div></div>
+  <div class="step"><div class="num">3</div><div><b>See next week's cost</b>
+    <span>Your basket total, now vs predicted next week</span></div></div>
+</div>
+""", unsafe_allow_html=True)
+
+with st.container(key="step1"):
+    st.markdown("<div class='step-title'>🏠 How many people live in your home?</div>",
+                unsafe_allow_html=True)
+    c1, c2 = st.columns([3, 2], gap="large")
+    with c1:
+        st.slider("Household size (people)", 1, 10, key="household", on_change=on_household_change,
+                  format="%d people", label_visibility="collapsed")
+        st.caption("We suggest typical weekly amounts for this many people. "
+                   "Changing it rescales every quantity in your basket.")
+    with c2:
+        st.button("⭐ Start with a typical basket", width="stretch", type="primary",
+                  on_click=lambda: default_quantities(st.session_state.household),
+                  help="25 essential items (rice, dhal, coconut, vegetables, fish, ...) "
+                       "with typical weekly amounts for your household.")
+        st.button("✕ Start with an empty basket", width="stretch", on_click=clear_basket,
+                  help="Set every quantity to 0 and pick items yourself.")
 
 with st.container(key="summary"):
-    c1, c2, c3, c4 = st.columns(4)
-    c1.metric(f"🧺 Items in basket", f"{len(basket)}")
-    c2.metric(f"Cost now ({this_week})", rs(now_total))
-    c3.metric(f"Predicted next week", rs(next_total),
-              delta=(f"{next_total - now_total:+,.0f} Rs ({(next_total / now_total - 1) * 100:+.1f}%)"
-                     if now_total else None),
-              delta_color="inverse")
-    c4.metric("Likely range next week", f"{rs(low_total)} – {rs(high_total)}" if now_total else "–",
-              help="From the model's typical errors on unseen 2026 weeks (10th–90th percentile "
-                   "by category): real prices fell inside each item's range about 80% of the time.")
+    if now_total:
+        diff = next_total - now_total
+        trend = change_html(diff / now_total * 100)
+        sub_next = f"{trend} &nbsp;{'+' if diff >= 0 else '−'}{rs(abs(diff))} vs now"
+        rng = f"{rs(low_total)} – {rs(high_total)}"
+    else:
+        sub_next, rng = "add items to see a forecast", "–"
+    st.markdown(f"""
+<div class="tiles">
+  <div class="tile"><div class="lbl">🧺 Items in basket</div><div class="val">{len(basket)}</div>
+    <div class="sub">for {st.session_state.household} people</div></div>
+  <div class="tile"><div class="lbl">💵 Cost now</div><div class="val">{rs(now_total)}</div>
+    <div class="sub">at {this_week} prices</div></div>
+  <div class="tile accent"><div class="lbl">🔮 Predicted next week</div><div class="val">{rs(next_total)}</div>
+    <div class="sub">{sub_next}</div></div>
+  <div class="tile" title="From the model's typical errors on unseen 2026 weeks (10th–90th percentile by
+category): real prices fell inside each item's range about 80% of the time.">
+    <div class="lbl">📏 Could be between ⓘ</div><div class="val" style="font-size:1.15rem">{rng}</div>
+    <div class="sub">depending on the market</div></div>
+</div>
+""", unsafe_allow_html=True)
+
+st.markdown("<div class='step-title'>🛍️ Choose your items and weekly amounts</div>"
+            "<div class='step-hint'>Pick a food group, then use <b>+ / −</b> on each card. "
+            "Set 0 to remove an item. Items in your basket have a <b style='color:#2d6a4f'>green border</b>."
+            "</div>", unsafe_allow_html=True)
 
 tab_build, tab_basket, tab_trends, tab_movers, tab_model = st.tabs(
-    ["🛍️ Choose items", f"🧾 My basket ({len(basket)})", "📈 Price trends",
-     "🔥 Biggest movers", "ℹ️ About"])
+    ["🛍️ Choose items", f"🧾 My basket & total ({len(basket)})", "🔍 Check a price",
+     "🔔 Price alerts", "ℹ️ How it works"])
 
 
 # ----------------------------------------------------------------------------
@@ -277,19 +424,22 @@ tab_build, tab_basket, tab_trends, tab_movers, tab_model = st.tabs(
 
 def item_card(r):
     price_lbl, qty_lbl, step = UNITS.get(r.unit, (r.unit, "units / week", 1.0))
-    with st.container(border=True):
+    state = "in" if st.session_state.get(r.key, 0) > 0 else "out"
+    with st.container(border=True, key=f"card_{state}_{r.key}"):
         photo = find_photo(r.display_name)
         if photo:
             st.image(str(photo), width="stretch")
         else:
             st.markdown(f"<div class='item-icon'>{r.icon}</div>", unsafe_allow_html=True)
-        badge = "<span class='badge'>essential</span>" if r.in_default_basket else ""
+        badge = "<span class='badge'>★ essential</span>" if r.in_default_basket else ""
         st.markdown(
-            f"<div class='item-name'>{r.display_name}{badge}</div>"
-            f"<div class='item-unit'>{price_lbl}</div>"
-            f"<div class='item-price'>Now: <b>{rs(r.price)}</b></div>"
-            f"<div class='item-pred'>Next week: <b>{rs(r.pred_price)}</b> "
-            f"{change_html(r.pred_change_pct)}</div>",
+            f"<div class='item-name'>{r.display_name}</div>"
+            f"<div class='item-unit'>{price_lbl}{badge}</div>"
+            f"<div class='prices'>"
+            f"<div><div class='k'>Now</div><div class='v'>{rs(r.price)}</div></div>"
+            f"<div style='text-align:right'><div class='k'>Next week</div>"
+            f"<div class='v'>{rs(r.pred_price)}</div></div></div>"
+            f"<div style='text-align:right;margin-top:.3rem'>{change_html(r.pred_change_pct)}</div>",
             unsafe_allow_html=True)
         st.number_input(qty_lbl, min_value=0.0, max_value=100.0, step=step, format="%g", key=r.key)
 
@@ -307,6 +457,13 @@ with tab_build:
                 for col, r in zip(cols, rows.iloc[start:start + CARDS_PER_ROW].itertuples()):
                     with col:
                         item_card(r)
+    if basket.empty:
+        st.markdown("<div class='next-hint'>👆 Your basket is empty. Add amounts on the cards, or press "
+                    "<b>⭐ Start with a typical basket</b> above.</div>", unsafe_allow_html=True)
+    else:
+        st.markdown(f"<div class='next-hint'>✅ <b>{len(basket)} items</b> chosen. Next week they will cost "
+                    f"about <b>{rs(next_total)}</b>. Open the <b>🧾 My basket &amp; total</b> tab above "
+                    f"to see the full list, monthly estimate and download.</div>", unsafe_allow_html=True)
 
 
 # ----------------------------------------------------------------------------
@@ -316,7 +473,7 @@ with tab_build:
 with tab_basket:
     if basket.empty:
         st.info("Your basket is empty. Add items in **🛍️ Choose items**, or press "
-                "**↺ Default basket** in the sidebar.")
+                "**⭐ Start with a typical basket** at the top.")
     else:
         b = basket.assign(
             item_lbl=basket.icon + " " + basket.display_name,
@@ -344,7 +501,7 @@ with tab_basket:
             st.subheader("Where the money goes next week")
             cat_cost = b.groupby("category").cost_next.sum().sort_values(ascending=False)
             st.bar_chart(cat_cost, horizontal=True, x_label="Rs per week", y_label="",
-                         color="#d1495b")
+                         color="#40916c")
         with c2:
             st.subheader("Monthly estimate")
             st.metric("Food cost per month (× 4.33 weeks)", rs(next_total * 4.33))
@@ -357,112 +514,213 @@ with tab_basket:
 
 
 # ----------------------------------------------------------------------------
-# Tab: price trends
+# Plain-language helpers
+# ----------------------------------------------------------------------------
+
+@st.cache_data
+def photo_uri(path: str) -> str:
+    import base64
+    return "data:image/jpeg;base64," + base64.b64encode(Path(path).read_bytes()).decode()
+
+
+def thumb_html(r, size: str = "3rem") -> str:
+    photo = find_photo(r.display_name)
+    if photo:
+        return f"<img src='{photo_uri(str(photo))}' style='width:{size};height:{size}' class='thumb'>"
+    return f"<div class='thumb thumb-icon' style='width:{size};height:{size}'>{r.icon}</div>"
+
+
+def unit_word(unit: str) -> str:
+    return UNITS.get(unit, (unit,))[0]
+
+
+def outlook(pct: float) -> tuple[str, str]:
+    """Plain-words verdict and a buying tip for a predicted % change."""
+    if pct >= 5:
+        return "noticeably <b class='up'>more expensive</b>", "💡 If you need it, buying this week could save you money."
+    if pct >= 1:
+        return "a little <b class='up'>more expensive</b>", "💡 Prices are creeping up; buying this week may save a little."
+    if pct <= -5:
+        return "noticeably <b class='down'>cheaper</b>", "💡 If you can wait, it should be cheaper next week."
+    if pct <= -1:
+        return "a little <b class='down'>cheaper</b>", "💡 If you can wait a week, you may save a little."
+    return "<b>about the same</b>", "💡 No need to rush; the price should stay steady."
+
+
+# ----------------------------------------------------------------------------
+# Tab: check a price
 # ----------------------------------------------------------------------------
 
 with tab_trends:
     options = pred.sort_values("display_name")
     labels = (options.icon + " " + options.display_name).tolist()
     first = basket.iloc[0] if not basket.empty else pred.iloc[0]
-    sel = st.selectbox("Item", labels, index=labels.index(f"{first.icon} {first.display_name}"))
+    c1, c2 = st.columns([2, 3])
+    sel = c1.selectbox("Which food do you want to check?", labels,
+                       index=labels.index(f"{first.icon} {first.display_name}"))
+    periods = {"6 months": 0.5, "1 year": 1, "3 years": 3, "All (since 2020)": 7}
+    period = c2.radio("Show prices for the last", list(periods), index=1, horizontal=True)
     row = options.iloc[labels.index(sel)]
-    years = st.slider("Show last N years", 1, 7, 3)
 
     h = history[history.item == row["item"]].sort_values("date")
-    h = h[h.date >= h.date.max() - pd.DateOffset(years=years)]
-    chart = pd.DataFrame({"Actual price": h.set_index("date").price})
-    nxt = pd.DataFrame({"Predicted next week": [row.price, row.pred_price]},
-                       index=[h.date.max(), next_date])
-    st.line_chart(chart.join(nxt, how="outer"),
-                  y_label=f"Rs {UNITS.get(row.unit, (row.unit,))[0]}", color=["#2b2d42", "#d1495b"])
+    h = h[h.date >= h.date.max() - pd.DateOffset(months=int(periods[period] * 12))]
+    diff = row.pred_price - row.price
+    verdict, tip = outlook(row.pred_change_pct)
+    yr = history[(history.item == row["item"]) &
+                 (history.date <= history.date.max() - pd.DateOffset(years=1))].sort_values("date").tail(1)
+    year_txt = ""
+    if len(yr) and yr.price.notna().all():
+        old = float(yr.price.iloc[0])
+        ch = (row.price / old - 1) * 100
+        year_txt = (f" A year ago it was <b>{rs(old)}</b>, so it is now "
+                    + (f"<b class='up'>{ch:.0f}% more expensive</b>." if ch >= 1 else
+                       f"<b class='down'>{-ch:.0f}% cheaper</b>." if ch <= -1 else "about the same price."))
+    st.markdown(f"""
+<div class="story">
+  {thumb_html(row, "5.5rem")}
+  <div>
+    <div class="story-title">{row.display_name} <span class="item-unit">({unit_word(row.unit)})</span></div>
+    <p>This week it costs <b>{rs(row.price)}</b>. Next week (from {next_date:%d %b}) we expect it to be
+    {verdict}: about <b>{rs(row.pred_price)}</b> {change_html(row.pred_change_pct)}
+    ({'+' if diff >= 0 else '−'}{rs(abs(diff))}). It will most likely be between
+    <b>{rs(row.low)}</b> and <b>{rs(row.high)}</b>.{year_txt}</p>
+    <div class="tip">{tip}</div>
+  </div>
+</div>
+""", unsafe_allow_html=True)
+
+    chart = pd.DataFrame({"Market price": h.set_index("date").price})
+    nxt = pd.DataFrame({"Our forecast": [row.price, row.pred_price]}, index=[h.date.max(), next_date])
+    st.line_chart(chart.join(nxt, how="outer"), y_label=f"Rs {unit_word(row.unit)}", x_label="",
+                  color=["#1b4332", "#e07a5f"], height=330)
+    st.caption("The dark line is the average weekly price in Colombo markets. "
+               "The short red line at the end is our forecast for next week.")
 
     c1, c2, c3, c4 = st.columns(4)
-    c1.metric(f"Now ({this_week})", rs(row.price))
-    c2.metric(f"Predicted ({next_week})", rs(row.pred_price),
-              delta=f"{row.pred_change_pct:+.1f}%", delta_color="inverse")
-    c3.metric("Likely range", f"{rs(row.low)} – {rs(row.high)}")
-    yr = h[h.date <= h.date.max() - pd.DateOffset(years=1)].tail(1)
-    if len(yr):
-        c4.metric("One year ago", rs(float(yr.price.iloc[0])),
-                  delta=f"{(row.price / float(yr.price.iloc[0]) - 1) * 100:+.1f}% since",
-                  delta_color="off")
+    c1.metric("This week", rs(row.price))
+    c2.metric("Next week (forecast)", rs(row.pred_price))
+    if h.price.notna().any():
+        lo_i, hi_i = h.price.idxmin(), h.price.idxmax()
+        c3.metric(f"Lowest in {period.split(' (')[0].lower()}", rs(h.price[lo_i]),
+                  help=f"Week of {h.date[lo_i]:%d %b %Y}")
+        c4.metric(f"Highest in {period.split(' (')[0].lower()}", rs(h.price[hi_i]),
+                  help=f"Week of {h.date[hi_i]:%d %b %Y}")
 
 
 # ----------------------------------------------------------------------------
-# Tab: biggest predicted movers
+# Tab: price alerts (biggest predicted changes)
 # ----------------------------------------------------------------------------
+
+def alert_rows(df: pd.DataFrame) -> str:
+    out = []
+    for r in df.itertuples():
+        d = r.pred_price - r.price
+        mine = "<span class='badge mine'>in your basket</span>" if r.qty > 0 else ""
+        out.append(f"""
+<div class="alert-row">{thumb_html(r)}
+  <div class="alert-main"><b>{r.display_name}</b>{mine}<br>
+    <span class="item-unit">{unit_word(r.unit)} · {rs(r.price)} → <b>{rs(r.pred_price)}</b></span></div>
+  <div class="alert-chg">{change_html(r.pred_change_pct)}<br>
+    <span class="item-unit">{'+' if d >= 0 else '−'}{rs(abs(d))}</span></div>
+</div>""")
+    return "".join(out)
+
 
 with tab_movers:
-    st.markdown(f"Predicted change from **{this_week}** to **{next_week}** for all {len(pred)} items.")
-    cat = st.selectbox("Category", ["All"] + CATEGORY_ORDER)
-    m = pred if cat == "All" else pred[pred.category == cat]
-    m = m.assign(item_lbl=m.icon + " " + m.display_name).sort_values("pred_change_pct")
-    show = m[["item_lbl", "category", "price", "pred_price", "pred_change_pct"]]
-    cfg = {
-        "item_lbl": "Item", "category": "Category",
-        "price": st.column_config.NumberColumn("Now", format="Rs %.2f"),
-        "pred_price": st.column_config.NumberColumn("Predicted", format="Rs %.2f"),
-        "pred_change_pct": st.column_config.NumberColumn("Change", format="%+.1f%%"),
-    }
-    c1, c2 = st.columns(2)
-    c1.subheader("📈 Expected to rise")
-    c1.dataframe(show.iloc[::-1].head(10), column_config=cfg, hide_index=True, width="stretch")
-    c2.subheader("📉 Expected to fall")
-    c2.dataframe(show.head(10), column_config=cfg, hide_index=True, width="stretch")
+    st.markdown(f"Foods whose price is expected to **change the most next week** (from {next_date:%d %b}). "
+                f"Use it to decide what to buy now and what can wait.")
+    cat = st.selectbox("Food group", ["All foods"] + CATEGORY_ORDER)
+    only_mine = st.toggle("Only items in my basket", value=False, disabled=basket.empty)
+    m = pred if cat == "All foods" else pred[pred.category == cat]
+    if only_mine:
+        m = m[m.qty > 0]
+    rising = m[m.pred_change_pct >= 0.5].sort_values("pred_change_pct", ascending=False).head(8)
+    falling = m[m.pred_change_pct <= -0.5].sort_values("pred_change_pct").head(8)
+    c1, c2 = st.columns(2, gap="large")
+    with c1:
+        st.markdown("<div class='alert-head up-head'>⬆️ Getting more expensive<span>buy early if you can</span>"
+                    "</div>", unsafe_allow_html=True)
+        st.markdown(alert_rows(rising) if len(rising) else
+                    "<div class='item-unit'>No big price rises expected here. 🎉</div>", unsafe_allow_html=True)
+    with c2:
+        st.markdown("<div class='alert-head down-head'>⬇️ Getting cheaper<span>worth waiting for</span>"
+                    "</div>", unsafe_allow_html=True)
+        st.markdown(alert_rows(falling) if len(falling) else
+                    "<div class='item-unit'>No big price drops expected here.</div>", unsafe_allow_html=True)
+    steady = len(m) - len(rising) - len(falling)
+    if steady > 0:
+        st.caption(f"The other {steady} foods are expected to stay about the same (or change less than shown).")
 
 
 # ----------------------------------------------------------------------------
-# Tab: about
+# Tab: how it works
 # ----------------------------------------------------------------------------
 
 with tab_model:
     t = metrics["test"]
     chosen_name = metrics["chosen_model"]
-    st.markdown(f"""
-**Data.** Weekly average retail prices from the Department of Census and Statistics
-(DCS) reports for main markets in the Colombo District, Jan 2020 – {this_week}
-({history.period.nunique()} weeks, {history["item"].nunique()} items), extracted from the
-published PDF reports.
-
-**Model.** A single **{chosen_name.title()}** gradient-boosting model for all items predicts
-next week's *relative* price change from the last 1–48 weeks of prices, rolling averages
-and volatility, market-wide and category-wide momentum, the week's price range, and the
-calendar (month, New Year, December). Hyperparameters were tuned with Optuna using
-expanding-window time-series cross-validation.
-
-**Accuracy on unseen 2026 weeks** (model trained only on 2020–2025):
-""")
-    rows = [("Naive: next week = this week", "naive"), ("Ridge regression (baseline)", "ridge"),
-            (f"{chosen_name.title()} (this app)", chosen_name)]
-    acc = pd.DataFrame([{
-        "Model": label,
-        "Avg error (Rs)": t[k]["MAE_Rs"],
-        "Avg error (%)": t[k]["MAPE_pct"],
-        "vs naive (MASE)": t[k]["MASE"],
-        "Up/down correct": (f"{t[k]['direction_acc_pct']:.0f}%"
-                            if t[k]["direction_acc_pct"] is not None else "–"),
-    } for label, k in rows])
-    st.dataframe(acc, hide_index=True, width="stretch",
-                 column_config={"Avg error (Rs)": st.column_config.NumberColumn(format="%.2f"),
-                                "Avg error (%)": st.column_config.NumberColumn(format="%.2f%%"),
-                                "vs naive (MASE)": st.column_config.NumberColumn(format="%.3f")})
     bm = metrics["test_basket"]
-    st.markdown(f"For the default 25-item basket, the predicted weekly total was off by "
-                f"**{bm['basket_MAPE_pct']:.2f}%** on average (naive: {bm['naive_basket_MAPE_pct']:.2f}%).")
-
-    c1, c2 = st.columns(2)
-    if (REPORTS / "basket_total_test.png").exists():
-        c1.image(str(REPORTS / "basket_total_test.png"), caption="Basket cost: actual vs predicted, 2026")
-    if (REPORTS / "feature_importance.png").exists():
-        c2.image(str(REPORTS / "feature_importance.png"), caption="What the model relies on")
+    mape = t[chosen_name]["MAPE_pct"]
+    st.markdown(f"""
+<div class="explain">
+  <div class="ex-card"><div class="ex-icon">📰</div><b>Where the prices come from</b>
+    <p>Every week the Department of Census and Statistics (DCS) publishes average food prices
+    from the main markets in Colombo. We use {history.period.nunique()} weeks of these prices,
+    from January 2020 to today, covering {history["item"].nunique()} foods.</p></div>
+  <div class="ex-card"><div class="ex-icon">🧠</div><b>How we predict next week</b>
+    <p>A computer model studied 7 years of these prices. It looks at how each food's price moved
+    in recent weeks, the time of year (like Avurudu in April and December festivals) and whether
+    whole food groups are rising or falling, then estimates next week's price.</p></div>
+  <div class="ex-card"><div class="ex-icon">🎯</div><b>How accurate is it?</b>
+    <p>We tested it on 2026 weeks it had never seen. Predictions were typically within
+    <b>{mape:.0f}%</b> of the real price (about Rs {mape * 5:.0f} on a Rs 500 item), and a family's
+    weekly basket total was within about <b>{bm['basket_MAPE_pct']:.0f}%</b>.</p></div>
+</div>
+""", unsafe_allow_html=True)
 
     st.markdown("""
-**Limitations.** Prices are Colombo open-market averages and may differ elsewhere in
-Sri Lanka. Weekly food prices are close to a random walk, so the model improves on
-"same as last week" only modestly; sudden shocks (floods, import bans, fuel price
-changes) cannot be foreseen from past prices. Default basket quantities are
-illustrative assumptions, not official consumption weights.
-
-*Source: Department of Census and Statistics, Sri Lanka — statistics.gov.lk.
-This is a student project, not an official DCS product.*
+#### Good to know
+- 📍 These are **Colombo market averages**. Your local shop or supermarket may charge more or less.
+- ⛈️ The model learns from past prices, so it **cannot foresee sudden events** such as floods,
+  import bans or a fuel price rise.
+- 🧺 The "typical basket" amounts are **examples** to get you started, not official figures.
+- 🎓 This is a **student project**, not an official DCS service.
 """)
+
+    with st.expander("📊 Technical details (model, accuracy tables, charts)"):
+        st.markdown(f"""
+**Data.** DCS "Open Market Weekly Average Retail Prices", Colombo District, Jan 2020 – {this_week}
+({history.period.nunique()} weeks, {history["item"].nunique()} items), extracted from the published PDF reports.
+
+**Model.** A single **{chosen_name.title()}** gradient-boosting model for all items predicts next week's
+*relative* price change (log ratio) from lagged prices (1–48 weeks), rolling means and volatility,
+market-wide and category-wide momentum, the week's min–max range and calendar features. Hyperparameters
+were tuned with Optuna using expanding-window time-series cross-validation (2023, 2024, 2025);
+the model was chosen on 2025 and tested once on 2026.
+""")
+        rows = [("Naive: next week = this week", "naive"), ("Ridge regression (baseline)", "ridge"),
+                (f"{chosen_name.title()} (this app)", chosen_name)]
+        acc = pd.DataFrame([{
+            "Model": label,
+            "Avg error (Rs)": t[k]["MAE_Rs"],
+            "Avg error (%)": t[k]["MAPE_pct"],
+            "vs naive (MASE)": t[k]["MASE"],
+            "Up/down correct": (f"{t[k]['direction_acc_pct']:.0f}%"
+                                if t[k]["direction_acc_pct"] is not None else "–"),
+        } for label, k in rows])
+        st.dataframe(acc, hide_index=True, width="stretch",
+                     column_config={"Avg error (Rs)": st.column_config.NumberColumn(format="%.2f"),
+                                    "Avg error (%)": st.column_config.NumberColumn(format="%.2f%%"),
+                                    "vs naive (MASE)": st.column_config.NumberColumn(format="%.3f")})
+        st.markdown(f"Default 25-item basket total, 2026: error **{bm['basket_MAPE_pct']:.2f}%** "
+                    f"(naive: {bm['naive_basket_MAPE_pct']:.2f}%). MASE below 1 means better than naive.")
+        c1, c2 = st.columns(2)
+        if (REPORTS / "basket_total_test.png").exists():
+            c1.image(str(REPORTS / "basket_total_test.png"), caption="Basket cost: actual vs predicted, 2026")
+        if (REPORTS / "feature_importance.png").exists():
+            c2.image(str(REPORTS / "feature_importance.png"), caption="What the model relies on")
+        st.caption("Source: Department of Census and Statistics, Sri Lanka — statistics.gov.lk.")
+
+st.markdown(f"<div class='footer'>🛒 FoodPrice LK · Data: Department of Census and Statistics, "
+            f"Sri Lanka · Model trained through {meta['trained_through']} · "
+            f"Predictions are estimates, not official figures.</div>", unsafe_allow_html=True)

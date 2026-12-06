@@ -1,8 +1,13 @@
 [theme]
-primaryColor = "#d1495b"
-backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f4f6f8"
-textColor = "#2b2d42"
+base = "light"
+primaryColor = "#2d6a4f"
+backgroundColor = "#f6faf6"
+secondaryBackgroundColor = "#e9f2eb"
+textColor = "#1b2e25"
+borderColor = "#d6e5da"
+baseRadius = "0.8rem"
+font = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap, sans-serif"
 
 [server]
 headless = true
