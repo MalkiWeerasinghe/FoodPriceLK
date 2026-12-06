@@ -100,6 +100,21 @@ st.markdown("""
 .stTabs [data-testid="stTab"][data-selected="true"] p { color:#fff !important; }
 .stTabs .react-aria-SelectionIndicator { display:none !important; }
 
+/* main tabs: larger, with a divider line and space below */
+.stTabs [role="tablist"] { gap:.55rem; row-gap:.55rem; padding-bottom:1rem; margin-bottom:1.2rem;
+                           border-bottom:1px solid var(--line) !important; }
+.stTabs [data-testid="stTab"] { padding:.5rem 1.15rem; }
+.stTabs [data-testid="stTab"] p { font-weight:500; }
+
+/* food-group tabs (tabs inside a tab): smaller, on a soft panel, green when selected */
+.stTabs .stTabs [role="tablist"] { background:var(--sand); border:1px solid var(--line) !important;
+    border-radius:1rem; padding:.7rem .8rem; margin:.2rem 0 1.4rem 0; gap:.45rem; row-gap:.5rem; }
+.stTabs .stTabs [data-testid="stTab"] { padding:.28rem .85rem; }
+.stTabs .stTabs [data-testid="stTab"] p { font-size:.9rem; }
+.stTabs .stTabs [data-testid="stTab"][data-selected="true"] { background:var(--brand); border-color:var(--brand); }
+.group-label { color:var(--muted); font-size:.82rem; font-weight:600; letter-spacing:.04em;
+               text-transform:uppercase; margin:0 0 .45rem .2rem; }
+
 /* ---------- item cards ---------- */
 [class*="st-key-card_"] { background:#fff; border-radius:1.1rem !important;
     transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
@@ -133,9 +148,10 @@ st.markdown("""
 .step b { display:block; font-size:.95rem; }
 .step span { color:var(--muted); font-size:.8rem; line-height:1.3; display:block; }
 .step-title { display:flex; align-items:center; gap:.6rem; font-size:1.25rem; font-weight:700;
-              margin:.4rem 0 .1rem 0; }
+              margin:1.6rem 0 .1rem 0; }
+.st-key-step1 .step-title { margin-top:.2rem; }
 .step-title .num { flex-basis:1.9rem; height:1.9rem; font-size:.95rem; }
-.step-hint { color:var(--muted); font-size:.88rem; margin:0 0 .7rem 0; }
+.step-hint { color:var(--muted); font-size:.88rem; margin:.15rem 0 1.3rem 0; }
 .st-key-step1 { background:#fff; border:1px solid var(--line); border-radius:1.1rem;
                 padding:1rem 1.3rem .6rem 1.3rem; margin-bottom:.8rem; }
 .next-hint { background:#e9f5ec; border:1px dashed #95d5b2; color:#1b4332; border-radius:.9rem;
@@ -445,6 +461,7 @@ def item_card(r):
 
 
 with tab_build:
+    st.markdown("<div class='group-label'>Pick a food group</div>", unsafe_allow_html=True)
     cats = [c for c in CATEGORY_ORDER if c in set(pred.category)]
     counts = basket.category.value_counts()
     cat_tabs = st.tabs([f"{CATEGORY_ICONS.get(c, '')} {c}" + (f" ({counts[c]})" if c in counts else "")
