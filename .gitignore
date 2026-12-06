@@ -7,3 +7,4 @@ venv/
 catboost_info/
 *.tmp
 assests/
+kaggle/
