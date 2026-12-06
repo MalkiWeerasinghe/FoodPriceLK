@@ -54,19 +54,19 @@ st.set_page_config(page_title="FoodPrice LK", page_icon="🛒", layout="wide")
 
 st.markdown("""
 <style>
-:root { --ink:#1b2e25; --muted:#66786d; --brand:#2d6a4f; --brand-dark:#1b4332;
-        --leaf:#40916c; --mint:#95d5b2; --sand:#eaf3ec; --line:#d6e5da; }
+:root { --ink:#2B2D42; --muted:#6B6E80; --brand:#0E8F9C; --brand-dark:#0B5F68;
+        --leaf:#E63946; --mint:#9ED9DF; --sand:#FFF1DC; --line:#F0E2CC; --saffron:#F4A300; }
 .block-container { padding-top: 4.6rem; max-width: 1280px; }
-[data-testid="stHeader"] { background: rgba(246,250,246,.85); backdrop-filter: blur(6px); }
+[data-testid="stHeader"] { background: rgba(255,248,238,.85); backdrop-filter: blur(6px); }
 
 /* ---------- hero banner ---------- */
 .hero {
     position: relative; overflow: hidden; border-radius: 1.4rem; color: #fff;
     padding: 1.9rem 2.2rem 1.7rem 2.2rem; margin-bottom: 1.1rem;
-    background: radial-gradient(circle at 88% 15%, rgba(233,196,106,.38) 0, transparent 36%),
-                radial-gradient(circle at 10% 110%, rgba(149,213,178,.30) 0, transparent 40%),
-                linear-gradient(120deg, #081c15 0%, #1b4332 45%, #2d6a4f 75%, #40916c 100%);
-    box-shadow: 0 12px 30px -12px rgba(27,67,50,.6);
+    background: radial-gradient(circle at 88% 15%, rgba(244,163,0,.55) 0, transparent 38%),
+                radial-gradient(circle at 10% 110%, rgba(15,163,177,.28) 0, transparent 42%),
+                linear-gradient(115deg, #B5172B 0%, #E63946 45%, #F77F00 100%);
+    box-shadow: 0 12px 30px -12px rgba(181,23,43,.55);
 }
 .hero::after { content:"🥥 🌶️ 🍚 🐟 🥕 🍌"; position:absolute; right:1.8rem; top:1.5rem;
                font-size:1.7rem; letter-spacing:.3rem; opacity:.28; }
@@ -78,7 +78,7 @@ st.markdown("""
         font-size:.83rem; font-weight:500; }
 
 /* ---------- sticky summary tiles ---------- */
-.st-key-summary { position: sticky; top: 3.75rem; z-index: 50; background: #f6faf6;
+.st-key-summary { position: sticky; top: 3.75rem; z-index: 50; background: #FFF8EE;
                   padding: .35rem 0 .55rem 0; }
 .tiles { display:grid; grid-template-columns: repeat(4, 1fr); gap:.8rem; }
 .tile { background:#fff; border:1px solid var(--line); border-radius:1rem; padding:.8rem 1rem;
@@ -86,7 +86,7 @@ st.markdown("""
 .tile .lbl { color:var(--muted); font-size:.8rem; font-weight:500; }
 .tile .val { color:var(--ink); font-size:1.45rem; font-weight:700; line-height:1.3; }
 .tile .sub { font-size:.8rem; color:var(--muted); }
-.tile.accent { background:linear-gradient(135deg,#40916c,#1b4332); border:none; }
+.tile.accent { background:linear-gradient(135deg,#E63946,#F77F00); border:none; }
 .tile.accent .lbl, .tile.accent .sub { color:rgba(255,255,255,.85); }
 .tile.accent .val { color:#fff; }
 @media (max-width: 800px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
@@ -96,7 +96,7 @@ st.markdown("""
 .stTabs [data-testid="stTab"] { background:#fff; border:1px solid var(--line); border-radius:999px;
     padding:.3rem .95rem; height:auto; transition: background .15s ease; }
 .stTabs [data-testid="stTab"]:hover { background:var(--sand); }
-.stTabs [data-testid="stTab"][data-selected="true"] { background:var(--ink); border-color:var(--ink); }
+.stTabs [data-testid="stTab"][data-selected="true"] { background:var(--leaf); border-color:var(--leaf); }
 .stTabs [data-testid="stTab"][data-selected="true"] p { color:#fff !important; }
 .stTabs .react-aria-SelectionIndicator { display:none !important; }
 
@@ -106,7 +106,7 @@ st.markdown("""
 .stTabs [data-testid="stTab"] { padding:.5rem 1.15rem; }
 .stTabs [data-testid="stTab"] p { font-weight:500; }
 
-/* food-group tabs (tabs inside a tab): smaller, on a soft panel, green when selected */
+/* food-group tabs (tabs inside a tab): smaller, on a soft panel, teal when selected */
 .stTabs .stTabs [role="tablist"] { background:var(--sand); border:1px solid var(--line) !important;
     border-radius:1rem; padding:.7rem .8rem; margin:.2rem 0 1.4rem 0; gap:.45rem; row-gap:.5rem; }
 .stTabs .stTabs [data-testid="stTab"] { padding:.28rem .85rem; }
@@ -121,7 +121,7 @@ st.markdown("""
 [class*="st-key-card_"]:hover { transform: translateY(-4px);
     box-shadow: 0 14px 28px -14px rgba(43,45,66,.35); }
 [class*="st-key-card_in_"] { border-color: var(--brand) !important;
-    box-shadow: 0 0 0 1px var(--brand), 0 8px 20px -14px rgba(45,106,79,.6); }
+    box-shadow: 0 0 0 1px var(--brand), 0 8px 20px -14px rgba(14,143,156,.55); }
 [class*="st-key-card_"] img { border-radius:.8rem; aspect-ratio:1/1; object-fit:cover; }
 .item-icon  { font-size:3.6rem; line-height:1; text-align:center; padding:1.2rem 0;
               background:var(--sand); border-radius:.8rem; }
@@ -132,8 +132,8 @@ st.markdown("""
 .prices .k { color:var(--muted); font-size:.72rem; }
 .prices .v { font-weight:700; font-size:1rem; }
 .pill { display:inline-block; border-radius:999px; padding:.05rem .5rem; font-size:.75rem; font-weight:600; }
-.up   { color:#b42318; } .pill.up   { background:#fde8e6; }
-.down { color:#1b7a4a; } .pill.down { background:#d8f3dc; }
+.up   { color:#C1121F; } .pill.up   { background:#FDE4E6; }
+.down { color:#0B7C87; } .pill.down { background:#DDF3F5; }
 .flat { color:#6c757d; } .pill.flat { background:#eceff1; }
 .item-unit .badge { float:right; }
 .badge { background:#fff3d6; color:#9a6400; border-radius:999px; padding:.05rem .5rem;
@@ -154,7 +154,7 @@ st.markdown("""
 .step-hint { color:var(--muted); font-size:.88rem; margin:.15rem 0 1.3rem 0; }
 .st-key-step1 { background:#fff; border:1px solid var(--line); border-radius:1.1rem;
                 padding:1rem 1.3rem .6rem 1.3rem; margin-bottom:.8rem; }
-.next-hint { background:#e9f5ec; border:1px dashed #95d5b2; color:#1b4332; border-radius:.9rem;
+.next-hint { background:#E3F6F8; border:1px dashed #9ED9DF; color:#0B5F68; border-radius:.9rem;
              padding:.75rem 1rem; margin-top:1rem; font-size:.92rem; }
 @media (max-width: 800px) { .steps { grid-template-columns: 1fr; } }
 
@@ -168,12 +168,12 @@ st.markdown("""
 .tip { background:#fff8e6; border-radius:.7rem; padding:.45rem .8rem; font-size:.9rem; color:#7a5300; }
 .alert-head { font-weight:700; font-size:1.1rem; padding:.55rem .9rem; border-radius:.8rem; margin-bottom:.5rem; }
 .alert-head span { font-weight:500; font-size:.8rem; margin-left:.5rem; opacity:.8; }
-.up-head { background:#fde8e6; color:#b42318; } .down-head { background:#d8f3dc; color:#1b4332; }
+.up-head { background:#FDE4E6; color:#C1121F; } .down-head { background:#DDF3F5; color:#0B5F68; }
 .alert-row { display:flex; gap:.8rem; align-items:center; background:#fff; border:1px solid var(--line);
              border-radius:.9rem; padding:.5rem .7rem; margin-bottom:.45rem; }
 .alert-main { flex:1; line-height:1.35; }
 .alert-chg { text-align:right; line-height:1.5; }
-.badge.mine { background:#d8f3dc; color:#1b4332; margin-left:.4rem; }
+.badge.mine { background:#DDF3F5; color:#0B5F68; margin-left:.4rem; }
 .explain { display:grid; grid-template-columns:repeat(3,1fr); gap:.9rem; margin:.3rem 0 1rem 0; }
 .ex-card { background:#fff; border:1px solid var(--line); border-radius:1.1rem; padding:1rem 1.1rem; }
 .ex-card p { color:#4a4e5a; font-size:.9rem; line-height:1.55; margin:.35rem 0 0 0; }
@@ -183,7 +183,7 @@ st.markdown("""
 /* ---------- metrics elsewhere, sidebar, footer ---------- */
 [data-testid="stMetric"] { background:#fff; border:1px solid var(--line); border-radius:1rem;
                            padding:.7rem 1rem; }
-[data-testid="stSidebar"] { background: linear-gradient(180deg,#d8f3dc 0%,#f6faf6 100%); }
+[data-testid="stSidebar"] { background: linear-gradient(180deg,#FFE3B3 0%,#FFF8EE 100%); }
 .footer { text-align:center; color:var(--muted); font-size:.8rem; margin-top:2.5rem;
           padding-top:1rem; border-top:1px solid var(--line); }
 </style>
@@ -426,7 +426,7 @@ category): real prices fell inside each item's range about 80% of the time.">
 
 st.markdown("<div class='step-title'>🛍️ Choose your items and weekly amounts</div>"
             "<div class='step-hint'>Pick a food group, then use <b>+ / −</b> on each card. "
-            "Set 0 to remove an item. Items in your basket have a <b style='color:#2d6a4f'>green border</b>."
+            "Set 0 to remove an item. Items in your basket have a <b style='color:#0B7C87'>teal border</b>."
             "</div>", unsafe_allow_html=True)
 
 tab_build, tab_basket, tab_trends, tab_movers, tab_model = st.tabs(
@@ -518,7 +518,7 @@ with tab_basket:
             st.subheader("Where the money goes next week")
             cat_cost = b.groupby("category").cost_next.sum().sort_values(ascending=False)
             st.bar_chart(cat_cost, horizontal=True, x_label="Rs per week", y_label="",
-                         color="#40916c")
+                         color="#F28C00")
         with c2:
             st.subheader("Monthly estimate")
             st.metric("Food cost per month (× 4.33 weeks)", rs(next_total * 4.33))
@@ -609,7 +609,7 @@ with tab_trends:
     chart = pd.DataFrame({"Market price": h.set_index("date").price})
     nxt = pd.DataFrame({"Our forecast": [row.price, row.pred_price]}, index=[h.date.max(), next_date])
     st.line_chart(chart.join(nxt, how="outer"), y_label=f"Rs {unit_word(row.unit)}", x_label="",
-                  color=["#1b4332", "#e07a5f"], height=330)
+                  color=["#2B2D42", "#E63946"], height=330)
     st.caption("The dark line is the average weekly price in Colombo markets. "
                "The short red line at the end is our forecast for next week.")
 
