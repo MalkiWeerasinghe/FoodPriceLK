@@ -194,8 +194,23 @@ st.markdown("""
 # Loading and prediction (cached)
 # ----------------------------------------------------------------------------
 
+def files_version(*paths: Path) -> tuple:
+    """Size and modification time of each file. Passed to the cached loaders so a
+    new DCS report or retrained model (pushed to the repo) clears the cache."""
+    return tuple((p.name, p.stat().st_size, p.stat().st_mtime_ns) for p in paths if p.exists())
+
+
+def data_version() -> tuple:
+    return files_version(DATA / "basket.json", DATA / "clean_weekly_prices.csv", DATA / "features.csv",
+                         REPORTS / "metrics.json", REPORTS / "test_predictions.csv")
+
+
+def model_version() -> tuple:
+    return files_version(*sorted(MODELS.glob("*")))
+
+
 @st.cache_resource
-def load_model():
+def load_model(version: tuple = ()):
     meta = json.loads((MODELS / "model_meta.json").read_text(encoding="utf-8"))
     boosters = {}
     if "lightgbm" in meta["files"]:
@@ -207,7 +222,7 @@ def load_model():
 
 
 @st.cache_data
-def load_data():
+def load_data(version: tuple = ()):
     items = pd.DataFrame(json.loads((DATA / "basket.json").read_text(encoding="utf-8")))
     history = pd.read_csv(DATA / "clean_weekly_prices.csv", parse_dates=["date"])
     features = pd.read_csv(DATA / "features.csv")
@@ -219,7 +234,7 @@ def load_data():
 @st.cache_data
 def predict_next_week(_meta, features: pd.DataFrame) -> pd.DataFrame:
     """Predict the period after the latest report for every item."""
-    _, boosters = load_model()
+    _, boosters = load_model(model_version())
     latest = features[features.period == features.period.max()]
     latest = latest[latest.price.notna()]
     X = add_model_features(latest, _meta["categories"])[_meta["features"]]
@@ -283,8 +298,8 @@ def change_html(pct: float) -> str:
 # Data
 # ----------------------------------------------------------------------------
 
-meta, _ = load_model()
-items, history, features, metrics, test_pred = load_data()
+meta, _ = load_model(model_version())
+items, history, features, metrics, test_pred = load_data(data_version())
 pred = predict_next_week(meta, features).merge(
     items[["item", "display_name", "category", "icon", "default_qty", "in_default_basket"]], on="item")
 bands = error_bands(test_pred, f"pred_{meta['kind']}")
