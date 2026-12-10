@@ -1,130 +1,130 @@
-Reports parsed : 325
-Rows written   : 37797  ->  C:\Users\malit\Desktop\FoodPriceLK\data\processed\weekly_prices.csv
+Reports parsed : 326
+Rows written   : 37916  ->  C:\Users\malit\Desktop\FoodPriceLK\data\processed\weekly_prices.csv
 Distinct items : 124
-Rows with this-week price missing: 1246
+Rows with this-week price missing: 1251
 
 Items (reports seen / reports with a price / first / last / units):
-  Anamalu                                        325  325  2020-01-07  2026-11-28  1kg
-  B.Onions - Imported                            325  325  2020-01-07  2026-11-28  1kg
-  Ash Pumpkin                                    325  320  2020-01-07  2026-11-28  1kg
-  Ash Plantain                                   325  325  2020-01-07  2026-11-28  1kg
-  Beans - Butter                                 325  300  2020-01-07  2026-11-28  1kg
-  Bandakka                                       325  325  2020-01-07  2026-11-28  1kg
-  Beans - Green                                  325  325  2020-01-07  2026-11-28  1kg
-  B.Onions - Local                               325   71  2020-01-07  2026-11-28  1kg
-  Bitter Guard                                   325  325  2020-01-07  2026-11-28  1kg
-  Bread                                          325  325  2020-01-07  2026-11-28  450g
-  BeetRoot                                       325  325  2020-01-07  2026-11-28  1kg
-  Beef                                           325  325  2020-01-07  2026-11-28  1kg
-  Chicken - Fresh                                325  325  2020-01-07  2026-11-28  1kg
-  Cinnamon                                       325  325  2020-01-07  2026-11-28  1kg
-  Coconut (Large)                                325  325  2020-01-07  2026-11-28  each
-  Chicken - Broiler                              325  325  2020-01-07  2026-11-28  1kg
-  Brinjal                                        325  325  2020-01-07  2026-11-28  1kg
-  Carrot                                         325  325  2020-01-07  2026-11-28  1kg
-  Capsicum                                       325  325  2020-01-07  2026-11-28  1kg
-  Cabbagge Seed                                  325  325  2020-01-07  2026-11-28  1kg
-  Coconut (Medium)                               325  325  2020-01-07  2026-11-28  each
-  Cummin Seed                                    325  325  2020-01-07  2026-11-28  1kg
-  Cucumber                                       325  325  2020-01-07  2026-11-28  1kg
-  Cowpea Whole - Average                         325  325  2020-01-07  2026-11-28  1kg
-  Corriander                                     325  325  2020-01-07  2026-11-28  1kg
-  Coconut Oil                                    325  325  2020-01-07  2026-11-28  750ml
-  Coconut - Average                              325  325  2020-01-07  2026-11-28  each
-  Coconut (small)                                325  325  2020-01-07  2026-11-28  each
-  Fresh Fish - Prawns                            325  324  2020-01-07  2026-11-28  1kg
-  Fresh Fish - Hurulla                           325  321  2020-01-07  2026-11-28  1kg
-  Fresh Fish - Kelewella                         325  324  2020-01-07  2026-11-28  1kg
-  Fresh Fish - Linna                             325  324  2020-01-07  2026-11-28  1kg
-  Fresh Fish - Mora                              325  320  2020-01-07  2026-11-28  1kg
-  Fresh Fish - Mullet                            325  323  2020-01-07  2026-11-28  1kg
-  Fresh Fish - Parati                            325  322  2020-01-07  2026-11-28  1kg
-  Dried Chillies - No 1.                         325  325  2020-01-07  2026-11-28  1kg
-  Dried Fish - Katta                             325  325  2020-01-07  2026-11-28  1kg
-  Dried Fish - Spratts                           325  325  2020-01-07  2026-11-28  1kg
-  Drumstick                                      325  297  2020-01-07  2026-11-28  1kg
-  Egg - (Average)                                325  324  2020-01-07  2026-11-28  each
-  Egg - White                                    325  324  2020-01-07  2026-11-28  each
-  Egg - Red                                      325  320  2020-01-07  2026-11-28  each
-  Fennel Seed                                    325  325  2020-01-07  2026-11-28  1kg
-  Fresh Fish - Balaya                            325  319  2020-01-07  2026-11-28  1kg
-  Garlic                                         325  325  2020-01-07  2026-11-28  1kg
-  Fresh Fish - Salaya                            325  324  2020-01-07  2026-11-28  1kg
-  Fresh Fish - Small Mullet                      325  323  2020-01-07  2026-11-28  1kg
-  Fresh Fish - Thalapath                         325  324  2020-01-07  2026-11-28  1kg
-  Gotukola                                       325  325  2020-01-07  2026-11-28  bunch
-  Gorakka                                        325  325  2020-01-07  2026-11-28  1kg
-  Green Chillies                                 325  325  2020-01-07  2026-11-28  1kg
-  Fresh Fish - Paraw                             325  324  2020-01-07  2026-11-28  1kg
-  Kohila Yams                                    325  325  2020-01-07  2026-11-28  1kg
-  Kolikuttu                                      325  325  2020-01-07  2026-11-28  1kg
-  Kohila Leaves                                  325  325  2020-01-07  2026-11-28  bunch
-  Knol Khol                                      325  325  2020-01-07  2026-11-28  1kg
-  Kankun                                         325  325  2020-01-07  2026-11-28  bunch
-  Kathurumurunga                                 325  325  2020-01-07  2026-11-28  bunch
-  Kadalai - Average                              325  325  2020-01-07  2026-11-28  1kg
-  Green Gram - Average                           325  325  2020-01-07  2026-11-28  1kg
-  Tomatoe - No 1.                                325  325  2020-01-07  2026-11-28  1kg
-  Tamarind                                       325  325  2020-01-07  2026-11-28  1kg
-  Thampala                                       325  325  2020-01-07  2026-11-28  bunch
-  Tin Fish                                       325  325  2020-01-07  2026-11-28  425g
-  Snake Gourd                                    325  325  2020-01-07  2026-11-28  1kg
-  Sarana                                         325  325  2020-01-07  2026-11-28  bunch
-  Sour Plantain                                  325  325  2020-01-07  2026-11-28  1kg
-  Sugar                                          325  325  2020-01-07  2026-11-28  1kg
-  Long Beans                                     325  325  2020-01-07  2026-11-28  1kg
-  Leeks                                          325  325  2020-01-07  2026-11-28  1kg
-  Limes                                          325  325  2020-01-07  2026-11-28  1kg
-  Mutton                                         325  325  2020-01-07  2026-11-28  1kg
-  Mukunuwenna                                    325  325  2020-01-07  2026-11-28  bunch
-  Mustard                                        325  325  2020-01-07  2026-11-28  1kg
-  Mathe Seed                                     325  325  2020-01-07  2026-11-28  1kg
-  Maldive Fish                                   325  325  2020-01-07  2026-11-28  1kg
-  Nivithi                                        325  325  2020-01-07  2026-11-28  500g
-  Nadu - Red                                     325  324  2020-01-07  2026-11-28  1kg
-  Nadu - White                                   325  324  2020-01-07  2026-11-28  1kg
-  Samba - No 2.                                  325   66  2020-01-07  2026-11-28  1kg
-  Raw Red - No 2.                                325  160  2020-01-07  2026-11-28  1kg
-  Raw Red - No 1.                                325  325  2020-01-07  2026-11-28  1kg
-  Raw White                                      325  325  2020-01-07  2026-11-28  1kg
-  Red Onions - Average                           325  325  2020-01-07  2026-11-28  1kg
-  Raddish                                        325  325  2020-01-07  2026-11-28  1kg
-  Raw Red - (Average)                            325  325  2020-01-07  2026-11-28  1kg
-  Potatoes - Imported                            325  325  2020-01-07  2026-11-28  1kg
-  Potatoes - Local                               325  325  2020-01-07  2026-11-28  1kg
-  Pork                                           325  311  2020-01-07  2026-11-28  1kg
-  Pineapple                                      325  325  2020-01-07  2026-11-28  1kg
-  Pepper - Powder                                325  325  2020-01-07  2026-11-28  1kg
-  Papaw                                          325  325  2020-01-07  2026-11-28  1kg
-  Vetakolu                                       325  325  2020-01-07  2026-11-28  1kg
-  Turmeric - Powder                              325  313  2020-01-07  2026-11-28  1kg
-  Wheat Flour                                    325  325  2020-01-07  2026-11-28  1kg
-  Red Pumpkin                                    325  325  2020-01-07  2026-11-28  1kg
-  Samba - (Average)                              325  325  2020-01-07  2026-11-28  1kg
-  Samba - No 1.                                  325  325  2020-01-07  2026-11-28  1kg
-  Arecanuts (Medium)                             324  324  2020-01-07  2026-11-28  100nuts
-  Arecanuts (Average)                            324  324  2020-01-07  2026-11-28  100nuts
-  Mysore Dhall - No 3.(Small)                    324  321  2020-01-07  2026-11-28  1kg
-  Salt                                           324  323  2020-01-07  2026-11-28  1kg pkt
-  Mysore Dhall - No 1.(Large)                    324  324  2020-01-07  2026-11-28  1kg
-  Mysore Dhall - (Average)                       324  324  2020-01-07  2026-11-28  1kg
-  Arecanuts (Small)                              324  322  2020-01-07  2026-11-28  100nuts
-  Dried Fish - Salaya - Average                  323  323  2020-01-07  2026-11-28  1kg
-  Mysore Dhall - No 2.(Medium)                   323  323  2020-01-07  2026-11-28  1kg
-  Betel Leaves (Small)                           267  267  2021-01-07  2026-11-28  100leaves
-  Betel Leaves (Medium)                          267  267  2021-01-07  2026-11-28  100leaves
-  Betel Leaves (Average)                         267  267  2021-01-07  2026-11-28  100leaves
-  Lactogen - II                                  266  266  2020-01-07  2026-11-28  300g,400g
-  Lactogen - I                                   266  266  2020-01-07  2026-11-28  300g,400g
-  Anchor                                         265  259  2020-01-07  2026-11-28  400g
-  Ponni Samba Imported                           233  222  2021-12-14  2026-11-28  1kg
-  Raw Red - Imported                             231   24  2022-01-07  2026-11-28  1kg
-  Nadu - White Imported                          173   65  2021-12-14  2026-11-28  1kg
-  Raw White Imported                             172   91  2021-12-14  2026-11-28  1kg
-  Pelwatta                                       157  157  2022-05-07  2026-11-28  400g
+  Anamalu                                        326  326  2020-01-07  2026-12-07  1kg
+  B.Onions - Imported                            326  326  2020-01-07  2026-12-07  1kg
+  Ash Pumpkin                                    326  321  2020-01-07  2026-12-07  1kg
+  Ash Plantain                                   326  326  2020-01-07  2026-12-07  1kg
+  Beans - Butter                                 326  301  2020-01-07  2026-12-07  1kg
+  Bandakka                                       326  326  2020-01-07  2026-12-07  1kg
+  Beans - Green                                  326  326  2020-01-07  2026-12-07  1kg
+  B.Onions - Local                               326   71  2020-01-07  2026-12-07  1kg
+  Bitter Guard                                   326  326  2020-01-07  2026-12-07  1kg
+  Bread                                          326  326  2020-01-07  2026-12-07  450g
+  BeetRoot                                       326  326  2020-01-07  2026-12-07  1kg
+  Beef                                           326  326  2020-01-07  2026-12-07  1kg
+  Chicken - Fresh                                326  326  2020-01-07  2026-12-07  1kg
+  Cinnamon                                       326  326  2020-01-07  2026-12-07  1kg
+  Coconut (Large)                                326  326  2020-01-07  2026-12-07  each
+  Chicken - Broiler                              326  326  2020-01-07  2026-12-07  1kg
+  Brinjal                                        326  326  2020-01-07  2026-12-07  1kg
+  Carrot                                         326  326  2020-01-07  2026-12-07  1kg
+  Capsicum                                       326  326  2020-01-07  2026-12-07  1kg
+  Cabbagge Seed                                  326  326  2020-01-07  2026-12-07  1kg
+  Coconut (Medium)                               326  326  2020-01-07  2026-12-07  each
+  Cummin Seed                                    326  326  2020-01-07  2026-12-07  1kg
+  Cucumber                                       326  326  2020-01-07  2026-12-07  1kg
+  Cowpea Whole - Average                         326  326  2020-01-07  2026-12-07  1kg
+  Corriander                                     326  326  2020-01-07  2026-12-07  1kg
+  Coconut Oil                                    326  326  2020-01-07  2026-12-07  750ml
+  Coconut - Average                              326  326  2020-01-07  2026-12-07  each
+  Coconut (small)                                326  326  2020-01-07  2026-12-07  each
+  Fresh Fish - Prawns                            326  325  2020-01-07  2026-12-07  1kg
+  Fresh Fish - Hurulla                           326  322  2020-01-07  2026-12-07  1kg
+  Fresh Fish - Kelewella                         326  325  2020-01-07  2026-12-07  1kg
+  Fresh Fish - Linna                             326  325  2020-01-07  2026-12-07  1kg
+  Fresh Fish - Mora                              326  321  2020-01-07  2026-12-07  1kg
+  Fresh Fish - Mullet                            326  324  2020-01-07  2026-12-07  1kg
+  Fresh Fish - Parati                            326  323  2020-01-07  2026-12-07  1kg
+  Dried Chillies - No 1.                         326  326  2020-01-07  2026-12-07  1kg
+  Dried Fish - Katta                             326  326  2020-01-07  2026-12-07  1kg
+  Dried Fish - Spratts                           326  326  2020-01-07  2026-12-07  1kg
+  Drumstick                                      326  298  2020-01-07  2026-12-07  1kg
+  Egg - (Average)                                326  325  2020-01-07  2026-12-07  each
+  Egg - White                                    326  325  2020-01-07  2026-12-07  each
+  Egg - Red                                      326  321  2020-01-07  2026-12-07  each
+  Fennel Seed                                    326  326  2020-01-07  2026-12-07  1kg
+  Fresh Fish - Balaya                            326  320  2020-01-07  2026-12-07  1kg
+  Garlic                                         326  326  2020-01-07  2026-12-07  1kg
+  Fresh Fish - Salaya                            326  325  2020-01-07  2026-12-07  1kg
+  Fresh Fish - Small Mullet                      326  324  2020-01-07  2026-12-07  1kg
+  Fresh Fish - Thalapath                         326  325  2020-01-07  2026-12-07  1kg
+  Gotukola                                       326  326  2020-01-07  2026-12-07  bunch
+  Gorakka                                        326  326  2020-01-07  2026-12-07  1kg
+  Green Chillies                                 326  326  2020-01-07  2026-12-07  1kg
+  Fresh Fish - Paraw                             326  325  2020-01-07  2026-12-07  1kg
+  Kohila Yams                                    326  326  2020-01-07  2026-12-07  1kg
+  Kolikuttu                                      326  326  2020-01-07  2026-12-07  1kg
+  Kohila Leaves                                  326  326  2020-01-07  2026-12-07  bunch
+  Knol Khol                                      326  326  2020-01-07  2026-12-07  1kg
+  Kankun                                         326  326  2020-01-07  2026-12-07  bunch
+  Kathurumurunga                                 326  326  2020-01-07  2026-12-07  bunch
+  Kadalai - Average                              326  326  2020-01-07  2026-12-07  1kg
+  Green Gram - Average                           326  326  2020-01-07  2026-12-07  1kg
+  Tomatoe - No 1.                                326  326  2020-01-07  2026-12-07  1kg
+  Tamarind                                       326  326  2020-01-07  2026-12-07  1kg
+  Thampala                                       326  326  2020-01-07  2026-12-07  bunch
+  Tin Fish                                       326  326  2020-01-07  2026-12-07  425g
+  Snake Gourd                                    326  326  2020-01-07  2026-12-07  1kg
+  Sarana                                         326  326  2020-01-07  2026-12-07  bunch
+  Sour Plantain                                  326  326  2020-01-07  2026-12-07  1kg
+  Sugar                                          326  326  2020-01-07  2026-12-07  1kg
+  Long Beans                                     326  326  2020-01-07  2026-12-07  1kg
+  Leeks                                          326  326  2020-01-07  2026-12-07  1kg
+  Limes                                          326  326  2020-01-07  2026-12-07  1kg
+  Mutton                                         326  326  2020-01-07  2026-12-07  1kg
+  Mukunuwenna                                    326  326  2020-01-07  2026-12-07  bunch
+  Mustard                                        326  326  2020-01-07  2026-12-07  1kg
+  Mathe Seed                                     326  326  2020-01-07  2026-12-07  1kg
+  Maldive Fish                                   326  326  2020-01-07  2026-12-07  1kg
+  Nivithi                                        326  326  2020-01-07  2026-12-07  500g
+  Nadu - Red                                     326  325  2020-01-07  2026-12-07  1kg
+  Nadu - White                                   326  325  2020-01-07  2026-12-07  1kg
+  Samba - No 2.                                  326   66  2020-01-07  2026-12-07  1kg
+  Raw Red - No 2.                                326  161  2020-01-07  2026-12-07  1kg
+  Raw Red - No 1.                                326  326  2020-01-07  2026-12-07  1kg
+  Raw White                                      326  326  2020-01-07  2026-12-07  1kg
+  Red Onions - Average                           326  326  2020-01-07  2026-12-07  1kg
+  Raddish                                        326  326  2020-01-07  2026-12-07  1kg
+  Raw Red - (Average)                            326  326  2020-01-07  2026-12-07  1kg
+  Potatoes - Imported                            326  326  2020-01-07  2026-12-07  1kg
+  Potatoes - Local                               326  326  2020-01-07  2026-12-07  1kg
+  Pork                                           326  312  2020-01-07  2026-12-07  1kg
+  Pineapple                                      326  326  2020-01-07  2026-12-07  1kg
+  Pepper - Powder                                326  326  2020-01-07  2026-12-07  1kg
+  Papaw                                          326  326  2020-01-07  2026-12-07  1kg
+  Vetakolu                                       326  326  2020-01-07  2026-12-07  1kg
+  Turmeric - Powder                              326  314  2020-01-07  2026-12-07  1kg
+  Wheat Flour                                    326  326  2020-01-07  2026-12-07  1kg
+  Red Pumpkin                                    326  326  2020-01-07  2026-12-07  1kg
+  Samba - (Average)                              326  326  2020-01-07  2026-12-07  1kg
+  Samba - No 1.                                  326  326  2020-01-07  2026-12-07  1kg
+  Arecanuts (Medium)                             325  325  2020-01-07  2026-12-07  100nuts
+  Arecanuts (Average)                            325  325  2020-01-07  2026-12-07  100nuts
+  Mysore Dhall - No 3.(Small)                    325  322  2020-01-07  2026-12-07  1kg
+  Salt                                           325  324  2020-01-07  2026-12-07  1kg pkt
+  Mysore Dhall - No 1.(Large)                    325  325  2020-01-07  2026-12-07  1kg
+  Mysore Dhall - (Average)                       325  325  2020-01-07  2026-12-07  1kg
+  Arecanuts (Small)                              325  323  2020-01-07  2026-12-07  100nuts
+  Dried Fish - Salaya - Average                  324  324  2020-01-07  2026-12-07  1kg
+  Mysore Dhall - No 2.(Medium)                   324  324  2020-01-07  2026-12-07  1kg
+  Betel Leaves (Small)                           268  268  2021-01-07  2026-12-07  100leaves
+  Betel Leaves (Medium)                          268  268  2021-01-07  2026-12-07  100leaves
+  Betel Leaves (Average)                         268  268  2021-01-07  2026-12-07  100leaves
+  Lactogen - II                                  267  267  2020-01-07  2026-12-07  300g,400g
+  Lactogen - I                                   267  267  2020-01-07  2026-12-07  300g,400g
+  Anchor                                         266  260  2020-01-07  2026-12-07  400g
+  Ponni Samba Imported                           234  223  2021-12-14  2026-12-07  1kg
+  Raw Red - Imported                             232   24  2022-01-07  2026-12-07  1kg
+  Nadu - White Imported                          174   65  2021-12-14  2026-12-07  1kg
+  Raw White Imported                             173   91  2021-12-14  2026-12-07  1kg
+  Pelwatta                                       158  158  2022-05-07  2026-12-07  400g
   Lakspray                                       109   99  2020-01-07  2022-04-28  400g
   Highland                                       109   93  2020-01-07  2022-04-28  400g
-  Maliban                                         74   72  2022-05-07  2026-11-28  400g
+  Maliban                                         75   73  2022-05-07  2026-12-07  400g
   Milk Powder - Imported                          59   59  2024-05-14  2025-08-07  400g
   Infant Milk Powder                              59   59  2024-05-14  2025-08-07  300g
   Milk Powder - Local                             59   59  2024-05-14  2025-08-07  400g

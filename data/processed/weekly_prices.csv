@@ -37796,3 +37796,122 @@ date,year,month,week,item,item_raw,unit,price,price_prev_week,price_last_year,pr
 2026-11-28,2026,11,4,Papaw,Papaw,1kg,281.67,281.15,222.36,260.0,300.0,0.2,26.7,data/raw/2026/DCSB-WRP-2026-11-W4.pdf,3
 2026-11-28,2026,11,4,Pineapple,Pineapple,1kg,377.83,374.23,360.52,350.0,400.0,1.0,4.8,data/raw/2026/DCSB-WRP-2026-11-W4.pdf,3
 2026-11-28,2026,11,4,Bread,Bread,450g,144.0,144.0,132.0,120.0,160.0,0.0,9.1,data/raw/2026/DCSB-WRP-2026-11-W4.pdf,3
+2026-12-07,2026,12,1,Ash Plantain,Ash Plantain,1kg,417.78,433.33,311.18,400.0,480.0,-3.6,34.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Ash Pumpkin,Ash Pumpkin,1kg,344.0,342.86,295.64,320.0,400.0,0.3,16.4,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Bandakka,Bandakka,1kg,428.0,433.85,449.55,400.0,480.0,-1.3,-4.8,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Brinjal,Brinjal,1kg,547.59,554.81,666.92,480.0,640.0,-1.3,-17.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Bitter Guard,Bitter Guard,1kg,734.4,660.91,1018.3,640.0,800.0,11.1,-27.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Cucumber,Cucumber,1kg,357.24,349.23,303.59,320.0,400.0,2.3,17.7,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Red Pumpkin,Red Pumpkin,1kg,424.0,436.92,244.89,400.0,480.0,-3.0,73.1,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Snake Gourd,Snake Gourd,1kg,528.57,580.87,672.43,480.0,640.0,-9.0,-21.4,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Gotukola,Gotukola,bunch,65.0,64.29,58.26,50.0,80.0,1.1,11.6,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Kankun,Kankun,bunch,77.86,78.46,80.52,70.0,80.0,-0.8,-3.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Kathurumurunga,Kathurumurunga,bunch,93.33,92.86,88.53,80.0,100.0,0.5,5.4,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Kohila Leaves,Kohila Leaves,bunch,92.5,96.36,89.89,80.0,100.0,-4.0,2.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Kohila Yams,Kohila Yams,1kg,456.0,444.44,347.92,400.0,560.0,2.6,31.1,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Vetakolu,Vetakolu,1kg,517.69,535.24,730.29,480.0,600.0,-3.3,-29.1,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Green Chillies,Green Chillies,1kg,932.14,920.0,1201.3,800.0,1000.0,1.3,-22.4,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Capsicum,Capsicum,1kg,1111.43,1156.0,1478.75,1000.0,1200.0,-3.9,-24.8,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Leeks,Leeks,1kg,529.33,542.31,439.39,480.0,600.0,-2.4,20.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Limes,Limes,1kg,1775.93,1818.75,794.92,1600.0,2000.0,-2.4,123.4,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Coconut - Average,Coconut - Average,each,184.76,184.61,191.34,150.0,220.0,0.1,-3.4,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Coconut (Large),Coconut (Large),each,203.18,203.48,210.72,200.0,220.0,-0.1,-3.6,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Coconut (Medium),Coconut (Medium),each,186.54,186.67,188.38,180.0,200.0,-0.1,-1.0,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Coconut (small),Coconut (small),each,164.55,163.7,174.9,150.0,180.0,0.5,-5.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Betel Leaves (Average),Betel Leaves (Average),100leaves,493.19,515.63,540.47,400.0,625.0,-4.4,-8.7,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Betel Leaves (Medium),Betel Leaves (Medium),100leaves,547.5,575.0,643.16,500.0,625.0,-4.8,-14.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Betel Leaves (Small),Betel Leaves (Small),100leaves,438.89,456.25,437.77,400.0,500.0,-3.8,0.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Arecanuts (Average),Arecanuts (Average),100nuts,1375.0,1385.71,1118.26,1200.0,1600.0,-0.8,23.0,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Arecanuts (Medium),Arecanuts (Medium),100nuts,1480.0,1500.0,1346.53,1400.0,1600.0,-1.3,9.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Arecanuts (Small),Arecanuts (Small),100nuts,1270.0,1271.43,890.0,1200.0,1400.0,-0.1,42.7,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Potatoes - Local,Potatoes - Local,1kg,434.62,441.25,397.66,400.0,480.0,-1.5,9.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Potatoes - Imported,Potatoes - Imported,1kg,257.5,252.61,232.12,240.0,300.0,1.9,10.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Coconut Oil,Coconut Oil,750ml,667.88,665.56,663.85,640.0,700.0,0.3,0.6,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Mukunuwenna,Mukunuwenna,bunch,79.33,78.57,79.92,70.0,80.0,1.0,-0.7,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Nivithi,Nivithi,500g,184.0,191.67,180.75,160.0,200.0,-4.0,1.8,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Sarana,Sarana,bunch,132.5,137.69,106.15,120.0,160.0,-3.8,24.8,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Thampala,Thampala,bunch,138.57,134.17,112.4,120.0,160.0,3.3,23.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Beans - Butter,Beans - Butter,1kg,1108.57,1100.0,923.56,1000.0,1200.0,0.8,20.0,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Beans - Green,Beans - Green,1kg,837.33,831.11,1149.94,800.0,1000.0,0.7,-27.2,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Long Beans,Long Beans,1kg,512.59,539.13,695.77,480.0,600.0,-4.9,-26.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,BeetRoot,BeetRoot,1kg,747.69,756.0,728.65,640.0,800.0,-1.1,2.6,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Cabbagge Seed,Cabbagge Seed,1kg,824.83,914.62,452.68,800.0,960.0,-9.8,82.2,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Carrot,Carrot,1kg,884.0,858.52,412.19,800.0,960.0,3.0,114.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Drumstick,Drumstick,1kg,1226.67,856.0,1281.25,1200.0,1280.0,43.3,-4.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Knol Khol,Knol Khol,1kg,545.45,523.33,621.06,480.0,600.0,4.2,-12.2,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Raddish,Raddish,1kg,432.59,446.0,401.26,400.0,480.0,-3.0,7.8,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Tomatoe - No 1.,Tomatoe - No 1.,1kg,847.41,850.83,647.33,800.0,1000.0,-0.4,30.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,1
+2026-12-07,2026,12,1,Dried Chillies - No 1.,Dried Chillies - No 1.,1kg,2544.44,2076.94,1060.56,2200.0,2600.0,22.5,139.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Corriander,Corriander,1kg,700.0,697.83,611.46,600.0,800.0,0.3,14.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Pepper - Powder,Pepper - Powder,1kg,2950.0,2963.64,2873.96,2800.0,3200.0,-0.5,2.6,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Turmeric - Powder,Turmeric - Powder,1kg,3369.57,3347.62,3576.65,3200.0,3600.0,0.7,-5.8,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Garlic,Garlic,1kg,575.0,568.64,580.71,500.0,600.0,1.1,-1.0,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Cummin Seed,Cummin Seed,1kg,1703.85,1659.09,1704.02,1600.0,2000.0,2.7,0.0,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Fennel Seed,Fennel Seed,1kg,1523.08,1486.36,1464.61,1400.0,1600.0,2.5,4.0,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Mustard,Mustard,1kg,742.31,730.43,739.12,600.0,800.0,1.6,0.4,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Mathe Seed,Mathe Seed,1kg,715.38,730.43,725.08,600.0,800.0,-2.1,-1.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Cinnamon,Cinnamon,1kg,7200.0,7346.15,6388.56,6000.0,8000.0,-2.0,12.7,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Gorakka,Gorakka,1kg,711.54,716.67,696.12,600.0,800.0,-0.7,2.2,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Maldive Fish,Maldive Fish,1kg,3205.56,3261.11,3002.27,3000.0,3600.0,-1.7,6.8,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Salt,Salt,1kg pkt,158.0,160.0,163.59,140.0,180.0,-1.3,-3.4,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Tamarind,Tamarind,1kg,1060.87,1045.45,1247.09,1000.0,1200.0,1.5,-14.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Red Onions - Average,Red Onions - Average,1kg,743.47,730.88,456.09,600.0,800.0,1.7,63.0,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,B.Onions - Local,B.Onions - Local,1kg,,,,,,,,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,B.Onions - Imported,B.Onions - Imported,1kg,336.9,331.81,231.49,320.0,360.0,1.5,45.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,2
+2026-12-07,2026,12,1,Raw Red - (Average),Raw Red - (Average),1kg,193.38,192.8,211.81,173.0,220.0,0.3,-8.7,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Raw Red - No 1.,Raw Red - No 1.,1kg,206.15,206.0,220.5,190.0,220.0,0.1,-6.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Raw Red - No 2.,Raw Red - No 2.,1kg,180.6,179.6,203.13,173.0,190.0,0.6,-11.1,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Raw Red - Imported,Raw Red - Imported,1kg,,,,,,,,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Raw White,Raw White local,1kg,202.1,201.28,219.17,173.0,220.0,0.4,-7.8,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Raw White Imported,Raw White Imported,1kg,,,,,,,,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Nadu - Red,Nadu - Red,1kg,230.19,228.75,236.19,200.0,240.0,0.6,-2.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Nadu - White,Nadu - White local,1kg,223.67,222.25,229.37,200.0,240.0,0.6,-2.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Nadu - White Imported,Nadu - White Imported,1kg,,,,,,,,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Samba - (Average),Samba - (Average),1kg,241.57,241.6,245.96,220.0,260.0,0.0,-1.8,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Samba - No 1.,Samba - No 1.,1kg,238.89,236.44,247.45,220.0,240.0,1.0,-3.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Samba - No 2.,Samba - No 2.,1kg,,,,,,,,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Ponni Samba Imported,Ponni Samba Imported,1kg,244.25,246.76,244.47,230.0,260.0,-1.0,-0.1,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Wheat Flour,Wheat Flour,1kg,214.62,215.37,184.25,200.0,240.0,-0.4,16.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Mysore Dhall - (Average),Mysore Dhall - (Average),1kg,333.57,332.41,331.39,248.0,500.0,0.3,0.7,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Mysore Dhall - No 1.(Large),Mysore Dhall - No 1.(Large),1kg,455.63,447.33,435.84,390.0,500.0,1.9,4.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Mysore Dhall - No 2.(Medium),Mysore Dhall - No 2.(Medium),1kg,287.5,291.52,296.8,260.0,320.0,-1.4,-3.1,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Mysore Dhall - No 3.(Small),Mysore Dhall - No 3.(Small),1kg,257.57,258.36,261.54,248.0,260.0,-0.3,-1.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Cowpea Whole - Average,Cowpea Whole - Average,1kg,897.07,891.59,1057.12,800.0,1000.0,0.6,-15.1,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Green Gram - Average,Green Gram - Average,1kg,873.06,866.6,812.77,774.5,1000.0,0.7,7.4,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Kadalai - Average,Kadalai - Average,1kg,537.31,532.0,538.47,380.0,720.0,1.0,-0.2,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Sugar,Sugar,1kg,265.7,264.31,223.69,249.0,280.0,0.5,18.8,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Fresh Fish - Paraw,Fresh Fish - Paraw,1kg,2455.0,2478.33,2724.15,2300.0,2600.0,-0.9,-9.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Fresh Fish - Mullet,Fresh Fish - Mullet,1kg,2605.0,2375.56,2820.27,2400.0,2800.0,9.7,-7.6,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Fresh Fish - Thalapath,Fresh Fish - Thalapath,1kg,3013.0,2881.67,2949.44,2600.0,3200.0,4.6,2.2,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Fresh Fish - Balaya,Fresh Fish - Balaya,1kg,1800.0,1702.0,1494.04,1600.0,1920.0,5.8,20.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Fresh Fish - Kelewella,Fresh Fish - Kelewella,1kg,2356.11,2328.33,2595.01,2200.0,2480.0,1.2,-9.2,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Fresh Fish - Mora,Fresh Fish - Mora,1kg,1908.57,1758.33,2084.3,1800.0,2000.0,8.5,-8.4,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Fresh Fish - Salaya,Fresh Fish - Salaya,1kg,705.63,650.0,595.81,600.0,800.0,8.6,18.4,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Fresh Fish - Parati,Fresh Fish - Parati,1kg,1342.86,1226.67,1595.1,1200.0,1400.0,9.5,-15.8,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Fresh Fish - Small Mullet,Fresh Fish - Small Mullet,1kg,1278.89,1151.54,1557.26,1200.0,1360.0,11.1,-17.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Fresh Fish - Hurulla,Fresh Fish - Hurulla,1kg,1310.0,892.5,1115.26,1200.0,1400.0,46.8,17.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Fresh Fish - Linna,Fresh Fish - Linna,1kg,1091.76,913.75,947.24,1000.0,1200.0,19.5,15.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Fresh Fish - Prawns,Fresh Fish - Prawns,1kg,2256.0,1920.0,2227.76,2000.0,2400.0,17.5,1.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Dried Fish - Katta,Dried Fish - Katta,1kg,3278.26,3282.61,2455.47,3200.0,3400.0,-0.1,33.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Dried Fish - Spratts,Dried Fish - Spratts,1kg,1570.83,1578.0,1278.45,1400.0,1800.0,-0.5,22.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Dried Fish - Salaya - Average,Dried Fish - Salaya - Average,1kg,1574.6,1558.33,1192.03,1400.0,1800.0,1.0,32.1,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Beef,Beef,1kg,3033.33,3033.33,2729.47,2900.0,3300.0,0.0,11.1,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Mutton,Mutton,1kg,4560.0,4522.73,4018.77,4400.0,4800.0,0.8,13.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Chicken - Fresh,Chicken - Fresh,1kg,1327.33,1338.13,1277.17,1200.0,1420.0,-0.8,3.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Chicken - Broiler,Chicken - Broiler,1kg,1280.0,1280.0,1180.0,1280.0,1280.0,0.0,8.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Pork,Pork,1kg,3200.0,3200.0,3000.0,3200.0,3200.0,0.0,6.7,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Egg - (Average),Egg - (Average),each,45.69,45.53,43.48,42.0,48.0,0.4,5.1,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Egg - Red,Egg - Red,each,46.77,46.53,44.57,44.0,48.0,0.5,4.9,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Egg - White,Egg - White,each,44.62,44.54,42.39,42.0,46.0,0.2,5.2,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Tin Fish,Tin Fish,425g,537.5,542.67,491.31,480.0,600.0,-1.0,9.4,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Maliban,Maliban,400g,1300.0,1300.0,1200.0,1300.0,1300.0,0.0,8.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Anchor,Anchor,400g,1300.0,1300.0,1200.0,1300.0,1300.0,0.0,8.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Pelwatta,Pelwatta,400g,1200.0,1200.0,1125.0,1200.0,1200.0,0.0,6.7,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Lactogen - II,Lactogen - II,300g,1700.0,1700.0,1500.0,1700.0,1700.0,0.0,13.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Lactogen - I,Lactogen - I,300g,1700.0,1700.0,1500.0,1700.0,1700.0,0.0,13.3,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Sour Plantain,Sour Plantain,1kg,260.0,271.48,193.25,240.0,280.0,-4.2,34.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Anamalu,Anamalu,1kg,383.81,384.44,317.69,360.0,400.0,-0.2,20.8,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Kolikuttu,Kolikuttu,1kg,468.85,472.0,316.37,450.0,500.0,-0.7,48.2,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Papaw,Papaw,1kg,281.85,281.67,288.06,260.0,300.0,0.1,-2.2,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Pineapple,Pineapple,1kg,370.74,377.83,354.61,350.0,400.0,-1.9,4.5,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
+2026-12-07,2026,12,1,Bread,Bread,450g,144.0,144.0,132.0,120.0,160.0,0.0,9.1,data/raw/2026/DCSB-WRP-2026-12-W1.pdf,3
