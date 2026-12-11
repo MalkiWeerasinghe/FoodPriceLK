@@ -112,6 +112,7 @@ st.markdown("""
 .stTabs .stTabs [data-testid="stTab"] { padding:.28rem .85rem; }
 .stTabs .stTabs [data-testid="stTab"] p { font-size:.9rem; }
 .stTabs .stTabs [data-testid="stTab"][data-selected="true"] { background:var(--brand); border-color:var(--brand); }
+.group-count { color:var(--muted); font-size:.88rem; margin:-.6rem 0 .8rem .2rem; }
 .group-label { color:var(--muted); font-size:.82rem; font-weight:600; letter-spacing:.04em;
                text-transform:uppercase; margin:0 0 .45rem .2rem; }
 
@@ -445,7 +446,9 @@ st.markdown("<div class='step-title'>🛍️ Choose your items and weekly amount
             "</div>", unsafe_allow_html=True)
 
 tab_build, tab_basket, tab_trends, tab_movers, tab_model = st.tabs(
-    ["🛍️ Choose items", f"🧾 My basket & total ({len(basket)})", "🔍 Check a price",
+    # Labels must stay the same on every rerun: Streamlit ties the selected tab to the
+    # labels, so a changing count in a label would jump back to the first tab.
+    ["🛍️ Choose items", "🧾 My basket & total", "🔍 Check a price",
      "🔔 Price alerts", "ℹ️ How it works"])
 
 
@@ -479,11 +482,13 @@ with tab_build:
     st.markdown("<div class='group-label'>Pick a food group</div>", unsafe_allow_html=True)
     cats = [c for c in CATEGORY_ORDER if c in set(pred.category)]
     counts = basket.category.value_counts()
-    cat_tabs = st.tabs([f"{CATEGORY_ICONS.get(c, '')} {c}" + (f" ({counts[c]})" if c in counts else "")
-                        for c in cats])
+    cat_tabs = st.tabs([f"{CATEGORY_ICONS.get(c, '')} {c}" for c in cats])   # fixed labels (see above)
     for cat, tab in zip(cats, cat_tabs):
         with tab:
             rows = pred[pred.category == cat]
+            n_in = int(counts.get(cat, 0))
+            st.markdown(f"<div class='group-count'>{n_in} of {len(rows)} {cat.lower()} items in your basket</div>",
+                        unsafe_allow_html=True)
             for start in range(0, len(rows), CARDS_PER_ROW):
                 cols = st.columns(CARDS_PER_ROW)
                 for col, r in zip(cols, rows.iloc[start:start + CARDS_PER_ROW].itertuples()):
